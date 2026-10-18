@@ -12,7 +12,7 @@ class NetworkFallbackTests(unittest.TestCase):
     def test_fallback_and_cache(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp)
-            folder=root/'disney-26'
+            folder=root/'disney'
             folder.mkdir()
             data={'parks':{'Park':{'id':'park','entities':[{'location':{'latitude':28.4,'longitude':-81.58}}]}}}
             (folder/'entity-locations.json').write_text(json.dumps(data))

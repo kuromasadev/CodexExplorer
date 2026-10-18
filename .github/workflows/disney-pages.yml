@@ -6,7 +6,7 @@ on:
     branches:
       - main
     paths:
-      - 'disney-26/**'
+      - 'disney/**'
       - '.github/workflows/disney-pages.yml'
 
   workflow_dispatch:
@@ -35,10 +35,16 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
+      # Preserve project folders so each site has its own URL beneath CodexExplorer.
+      - name: Assemble project sites
+        run: |
+          mkdir -p _site
+          cp -a disney _site/disney
+
       - name: Upload Disney dashboard
         uses: actions/upload-pages-artifact@v4
         with:
-          path: ./disney-26
+          path: ./_site
 
       - name: Deploy to GitHub Pages
         id: deployment

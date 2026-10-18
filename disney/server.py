@@ -1,4 +1,4 @@
-"""Local planner server. Run python disney-26/server.py from the repository root."""
+"""Local planner server. Run python disney/server.py from the repository root."""
 import hashlib
 import json
 import os
@@ -14,7 +14,7 @@ from urllib.parse import urlencode
 from walking import graph
 
 ROOT = Path(__file__).resolve().parent.parent
-CACHE = ROOT / 'disney-26' / '.cache'
+CACHE = ROOT / 'disney' / '.cache'
 LOCK = threading.Lock()
 last_request = 0
 blocked_until = 0
@@ -22,11 +22,11 @@ WALK_LOCK = threading.Lock()
 
 
 def walk_network(park_id):
-    locations = json.loads((ROOT / 'disney-26' / 'entity-locations.json').read_text(encoding='utf-8'))
+    locations = json.loads((ROOT / 'disney' / 'entity-locations.json').read_text(encoding='utf-8'))
     park = next((p for p in locations['parks'].values() if p['id'] == park_id), None)
     if not park:
         return 404, b'{"error":"Unknown park"}'
-    file = ROOT / 'disney-26' / 'walk-networks' / (park_id + '.json')
+    file = ROOT / 'disney' / 'walk-networks' / (park_id + '.json')
     with WALK_LOCK:
         if file.exists() and time.time()-file.stat().st_mtime < 7*86400:
             return 200, file.read_bytes()
@@ -134,5 +134,5 @@ class Handler(SimpleHTTPRequestHandler):
 
 
 if __name__ == '__main__':
-    print('Planner: http://localhost:8000/disney-26/')
+    print('Planner: http://localhost:8000/disney/')
     ThreadingHTTPServer(('127.0.0.1', 8000), Handler).serve_forever()
