@@ -1,0 +1,14 @@
+{
+  "name": "london-itinerary-planner",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A map-based ten-day England itinerary planner",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "dev": "node --env-file-if-exists=.env --watch server.mjs",
+    "test": "node test/planner.test.mjs && node test/routing.test.mjs",
+    "check": "node --check server.mjs && node --check public/app.js && node --check public/core.js && node --check lib/routing.mjs"
+  },
+  "engines": { "node": ">=22.6" }
+}

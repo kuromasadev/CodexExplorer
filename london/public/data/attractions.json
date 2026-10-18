@@ -1,0 +1,3663 @@
+{
+  "schema_version": "1.0.0",
+  "project": "England 15th anniversary 2027",
+  "generated_date": "2026-10-18",
+  "travel_dates": {
+    "departure": "2027-10-09",
+    "arrival_uk": "2027-10-10",
+    "return": "2027-10-18"
+  },
+  "travelers": 2,
+  "transport_policy": "No rental car. Public transit, heritage bus, walking, and optional taxis.",
+  "data_notes": [
+    "All walking times and coordinates are approximate planning values, not live verified routing; validate with TfL/National Rail/OpenStreetMap routing before booking.",
+    "near_transit YES means estimated 20 minutes or less on foot from listed stop. Bus/shuttle connections are recorded separately and marked UNKNOWN where no reliable walking access.",
+    "Reservation YES indicates recommended or normally required advance booking, not live inventory.",
+    "2027 timetables and performances are generally unconfirmed.",
+    "Image objects include Wikimedia Commons image search links for every item. image.url is null unless a specific image URL was verified; do not assume search_url is a direct image.",
+    "Ireland entries are historical discussion only and explicitly excluded from the England trip.",
+    "Event and generic experience coordinates are null when venue not determined."
+  ],
+  "summary": {
+    "total_entries": 93,
+    "england_entries": 78,
+    "ireland_discussed_but_excluded": 15
+  },
+  "attractions": [
+    {
+      "id": "covent-garden",
+      "name": "Covent Garden",
+      "category": "neighborhood",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.5117,
+        "longitude": -0.123,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Covent Garden London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Covent Garden Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Covent_Garden_London.jpg/1280px-Covent_Garden_London.jpg",
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Covent%20Garden%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Covent Garden London",
+          "status": "verified_image_url"
+        }
+      ]
+    },
+    {
+      "id": "seven-dials",
+      "name": "Seven Dials",
+      "category": "neighborhood",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5133,
+        "longitude": -0.126,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Seven Dials London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Covent Garden Underground",
+        "walk_minutes_estimate": 6,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Seven%20Dials%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Seven Dials London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "soho",
+      "name": "Soho",
+      "category": "neighborhood",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5137,
+        "longitude": -0.135,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Soho London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Tottenham Court Road Underground",
+        "walk_minutes_estimate": 6,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Soho%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Soho London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "cecil-court",
+      "name": "Cecil Court",
+      "category": "Harry Potter inspired street",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5102,
+        "longitude": -0.127,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Cecil Court London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Leicester Square Underground",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "Atmospheric old bookshop street; not a verified Harry Potter filming site",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Cecil%20Court%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Cecil Court London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "house-of-minalima",
+      "name": "House of MinaLima",
+      "category": "Harry Potter gallery",
+      "region": "Soho London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5143,
+        "longitude": -0.1357,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "House of MinaLima Soho London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Tottenham Court Road Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "Verify current gallery address before routing",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=House%20of%20MinaLima%20Soho%20London&title=Special:MediaSearch&type=image",
+          "search_query": "House of MinaLima Soho London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "rock-and-sole-plaice",
+      "name": "Rock and Sole Plaice",
+      "category": "fish and chips",
+      "region": "47 Endell Street London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.5154,
+        "longitude": -0.1249,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Rock and Sole Plaice 47 Endell Street London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Covent Garden Underground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": "https://www.rockandsoleplaice.com/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Rock%20and%20Sole%20Plaice%2047%20Endell%20Street%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Rock and Sole Plaice 47 Endell Street London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "golden-union",
+      "name": "Golden Union",
+      "category": "fish and chips",
+      "region": "38 Poland Street Soho London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5146,
+        "longitude": -0.1371,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Golden Union 38 Poland Street Soho London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Oxford Circus Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Golden%20Union%2038%20Poland%20Street%20Soho%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Golden Union 38 Poland Street Soho London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "poppies-fish-and-chips-camden",
+      "name": "Poppies Fish and Chips Camden",
+      "category": "fish and chips",
+      "region": "30 Hawley Crescent Camden London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.541,
+        "longitude": -0.144,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Poppies Fish and Chips Camden 30 Hawley Crescent Camden London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Camden Town Underground",
+        "walk_minutes_estimate": 6,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Poppies%20Fish%20and%20Chips%20Camden%2030%20Hawley%20Crescent%20Camden%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Poppies Fish and Chips Camden 30 Hawley Crescent Camden London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "west-end-musical",
+      "name": "West End musical",
+      "category": "theatre experience",
+      "region": "Theatreland London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.5129,
+        "longitude": -0.128,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "West End musical Theatreland London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Leicester Square Underground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Examples Wicked and Les Miserables; exact theatre depends on show",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=West%20End%20musical%20Theatreland%20London&title=Special:MediaSearch&type=image",
+          "search_query": "West End musical Theatreland London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "wicked-musical",
+      "name": "Wicked musical",
+      "category": "theatre",
+      "region": "Apollo Victoria Theatre London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4957,
+        "longitude": -0.1427,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Wicked musical Apollo Victoria Theatre London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Victoria Underground",
+        "walk_minutes_estimate": 2,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Wicked%20musical%20Apollo%20Victoria%20Theatre%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Wicked musical Apollo Victoria Theatre London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "les-miserables-musical",
+      "name": "Les Miserables musical",
+      "category": "theatre",
+      "region": "Sondheim Theatre London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5115,
+        "longitude": -0.1322,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Les Miserables musical Sondheim Theatre London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Piccadilly Circus Underground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Les%20Miserables%20musical%20Sondheim%20Theatre%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Les Miserables musical Sondheim Theatre London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "harry-potter-and-the-cursed-child",
+      "name": "Harry Potter and the Cursed Child",
+      "category": "theatre",
+      "region": "Palace Theatre London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5133,
+        "longitude": -0.1294,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Harry Potter and the Cursed Child Palace Theatre London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Leicester Square Underground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Two-part production; substantial time commitment",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Harry%20Potter%20and%20the%20Cursed%20Child%20Palace%20Theatre%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Harry Potter and the Cursed Child Palace Theatre London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "buckingham-palace-exterior",
+      "name": "Buckingham Palace exterior",
+      "category": "landmark",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5014,
+        "longitude": -0.1419,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Buckingham Palace exterior London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "St James Park Underground",
+        "walk_minutes_estimate": 12,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Buckingham%20Palace%20exterior%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Buckingham Palace exterior London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "st-james-park",
+      "name": "St James Park",
+      "category": "park",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5025,
+        "longitude": -0.1348,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "St James Park London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "St James Park Underground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=St%20James%20Park%20London&title=Special:MediaSearch&type=image",
+          "search_query": "St James Park London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "big-ben-and-houses-of-parliament",
+      "name": "Big Ben and Houses of Parliament",
+      "category": "landmark",
+      "region": "Westminster London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5007,
+        "longitude": -0.1246,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Big Ben and Houses of Parliament Westminster London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Westminster Underground",
+        "walk_minutes_estimate": 2,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Big%20Ben%20and%20Houses%20of%20Parliament%20Westminster%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Big Ben and Houses of Parliament Westminster London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "westminster-abbey-exterior",
+      "name": "Westminster Abbey exterior",
+      "category": "landmark",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4993,
+        "longitude": -0.1273,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Westminster Abbey exterior London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Westminster Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Westminster%20Abbey%20exterior%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Westminster Abbey exterior London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "thames-sightseeing-cruise",
+      "name": "Thames sightseeing cruise",
+      "category": "boat experience",
+      "region": "Westminster Pier London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5011,
+        "longitude": -0.1234,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Thames sightseeing cruise Westminster Pier London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE",
+          "BOAT"
+        ],
+        "nearest_transit": "Westminster Underground",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Boarding pier depends on cruise operator",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Thames%20sightseeing%20cruise%20Westminster%20Pier%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Thames sightseeing cruise Westminster Pier London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "south-bank",
+      "name": "South Bank",
+      "category": "neighborhood",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.506,
+        "longitude": -0.116,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "South Bank London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Waterloo Underground",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=South%20Bank%20London&title=Special:MediaSearch&type=image",
+          "search_query": "South Bank London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "london-eye",
+      "name": "London Eye",
+      "category": "landmark",
+      "region": "South Bank London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5033,
+        "longitude": -0.1196,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "London Eye South Bank London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Waterloo Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=London%20Eye%20South%20Bank%20London&title=Special:MediaSearch&type=image",
+          "search_query": "London Eye South Bank London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "tower-bridge",
+      "name": "Tower Bridge",
+      "category": "landmark",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5055,
+        "longitude": -0.0754,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Tower Bridge London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Tower Hill Underground",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Tower%20Bridge%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Tower Bridge London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "tower-of-london",
+      "name": "Tower of London",
+      "category": "castle historic site",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5081,
+        "longitude": -0.0759,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Tower of London London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Tower Hill Underground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Tower%20of%20London%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Tower of London London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "borough-market",
+      "name": "Borough Market",
+      "category": "market and Harry Potter filming vicinity",
+      "region": "Southwark London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5055,
+        "longitude": -0.091,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Borough Market Southwark London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE",
+          "RAIL"
+        ],
+        "nearest_transit": "London Bridge station",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Borough%20Market%20Southwark%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Borough Market Southwark London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "leadenhall-market",
+      "name": "Leadenhall Market",
+      "category": "Harry Potter filming location",
+      "region": "City of London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5127,
+        "longitude": -0.0835,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Leadenhall Market City of London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Monument Underground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Leadenhall%20Market%20City%20of%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Leadenhall Market City of London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "millennium-bridge",
+      "name": "Millennium Bridge",
+      "category": "Harry Potter filming location",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5095,
+        "longitude": -0.0985,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Millennium Bridge London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE",
+          "RAIL"
+        ],
+        "nearest_transit": "Blackfriars station",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Millennium%20Bridge%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Millennium Bridge London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "kings-cross-platform-9-3%2F4",
+      "name": "Kings Cross Platform 9 3/4",
+      "category": "Harry Potter photo spot",
+      "region": "Kings Cross Station London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5308,
+        "longitude": -0.1238,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Kings Cross Platform 9 3/4 Kings Cross Station London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE",
+          "RAIL"
+        ],
+        "nearest_transit": "Kings Cross St Pancras",
+        "walk_minutes_estimate": 1,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "Photo queue can be lengthy; paid photo optional",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Kings%20Cross%20Platform%209%203/4%20Kings%20Cross%20Station%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Kings Cross Platform 9 3/4 Kings Cross Station London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "bbc-broadcasting-house",
+      "name": "BBC Broadcasting House",
+      "category": "radio landmark",
+      "region": "Portland Place London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5186,
+        "longitude": -0.1431,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "BBC Broadcasting House Portland Place London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Oxford Circus Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "BBC Radio 1Xtra interest; studio access not guaranteed",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=BBC%20Broadcasting%20House%20Portland%20Place%20London&title=Special:MediaSearch&type=image",
+          "search_query": "BBC Broadcasting House Portland Place London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "bbc-radio-1xtra-audience-recording",
+      "name": "BBC Radio 1Xtra audience recording",
+      "category": "music and broadcast event",
+      "region": "BBC Broadcasting House London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "bonus",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5186,
+        "longitude": -0.1431,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "BBC Radio 1Xtra audience recording BBC Broadcasting House London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Oxford Circus Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Only if a public audience recording is announced",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=BBC%20Radio%201Xtra%20audience%20recording%20BBC%20Broadcasting%20House%20London&title=Special:MediaSearch&type=image",
+          "search_query": "BBC Radio 1Xtra audience recording BBC Broadcasting House London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "bbc-radio-theatre",
+      "name": "BBC Radio Theatre",
+      "category": "event venue",
+      "region": "BBC Broadcasting House London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "bonus",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5186,
+        "longitude": -0.1431,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "BBC Radio Theatre BBC Broadcasting House London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Oxford Circus Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=BBC%20Radio%20Theatre%20BBC%20Broadcasting%20House%20London&title=Special:MediaSearch&type=image",
+          "search_query": "BBC Radio Theatre BBC Broadcasting House London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "hidden-london-charing-cross-tour",
+      "name": "Hidden London Charing Cross tour",
+      "category": "underground guided tour",
+      "region": "Charing Cross London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.508,
+        "longitude": -0.1248,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Hidden London Charing Cross tour Charing Cross London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Charing Cross Underground",
+        "walk_minutes_estimate": 0,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": "https://bookings.ltmuseum.co.uk/events?category=Hidden+London",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Hidden%20London%20Charing%20Cross%20tour%20Charing%20Cross%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Hidden London Charing Cross tour Charing Cross London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "hidden-london-holborn-secret-platforms",
+      "name": "Hidden London Holborn secret platforms",
+      "category": "underground guided tour",
+      "region": "Holborn London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5174,
+        "longitude": -0.12,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Hidden London Holborn secret platforms Holborn London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Holborn Underground",
+        "walk_minutes_estimate": 0,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Hidden%20London%20Holborn%20secret%20platforms%20Holborn%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Hidden London Holborn secret platforms Holborn London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "hidden-london-aldwych-station",
+      "name": "Hidden London Aldwych station",
+      "category": "underground guided tour",
+      "region": "Aldwych London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5126,
+        "longitude": -0.115,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Hidden London Aldwych station Aldwych London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Holborn Underground",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Hidden%20London%20Aldwych%20station%20Aldwych%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Hidden London Aldwych station Aldwych London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "hidden-london-euston-lost-tunnels",
+      "name": "Hidden London Euston lost tunnels",
+      "category": "underground guided tour",
+      "region": "Euston London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5282,
+        "longitude": -0.1337,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Hidden London Euston lost tunnels Euston London"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "TUBE"
+        ],
+        "nearest_transit": "Euston Underground",
+        "walk_minutes_estimate": 0,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Hidden%20London%20Euston%20lost%20tunnels%20Euston%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Hidden London Euston lost tunnels Euston London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "london-underground-tube-ride",
+      "name": "London Underground Tube ride",
+      "category": "transit experience",
+      "region": "Central London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.515,
+        "longitude": -0.13,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "London Underground Tube ride Central London"
+      },
+      "access": {
+        "modes": [
+          "TUBE"
+        ],
+        "nearest_transit": "Multiple stations",
+        "walk_minutes_estimate": 0,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=London%20Underground%20Tube%20ride%20Central%20London&title=Special:MediaSearch&type=image",
+          "search_query": "London Underground Tube ride Central London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "tottenham-hotspur-stadium-tour",
+      "name": "Tottenham Hotspur Stadium Tour",
+      "category": "football stadium tour",
+      "region": "Tottenham London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.6043,
+        "longitude": -0.0662,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Tottenham Hotspur Stadium Tour Tottenham London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "White Hart Lane Overground",
+        "walk_minutes_estimate": 6,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Tottenham%20Hotspur%20Stadium%20Tour%20Tottenham%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Tottenham Hotspur Stadium Tour Tottenham London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "tottenham-hotspur-home-match",
+      "name": "Tottenham Hotspur home match",
+      "category": "football event",
+      "region": "Tottenham London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.6043,
+        "longitude": -0.0662,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Tottenham Hotspur home match Tottenham London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "White Hart Lane Overground",
+        "walk_minutes_estimate": 6,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "October 2027 fixtures not released; avoid assuming a home game",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Tottenham%20Hotspur%20home%20match%20Tottenham%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Tottenham Hotspur home match Tottenham London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "dare-skywalk-tottenham",
+      "name": "Dare Skywalk Tottenham",
+      "category": "stadium adventure",
+      "region": "Tottenham London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.6043,
+        "longitude": -0.0662,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Dare Skywalk Tottenham Tottenham London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "White Hart Lane Overground",
+        "walk_minutes_estimate": 6,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "User explicitly declined this experience",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Dare%20Skywalk%20Tottenham%20Tottenham%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Dare Skywalk Tottenham Tottenham London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "camden-market",
+      "name": "Camden Market",
+      "category": "market",
+      "region": "Camden London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.5417,
+        "longitude": -0.1465,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Camden Market Camden London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Camden Town Underground",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Camden%20Market%20Camden%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Camden Market Camden London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "regents-canal-camden",
+      "name": "Regents Canal Camden",
+      "category": "walk",
+      "region": "Camden London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5412,
+        "longitude": -0.1475,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Regents Canal Camden Camden London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Camden Town Underground",
+        "walk_minutes_estimate": 9,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Regents%20Canal%20Camden%20Camden%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Regents Canal Camden Camden London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "rogers-kitchen",
+      "name": "Rogers Kitchen",
+      "category": "Jamaican restaurant",
+      "region": "71 Camden Road London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5419,
+        "longitude": -0.138,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Rogers Kitchen 71 Camden Road London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Camden Road Overground",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Rogers%20Kitchen%2071%20Camden%20Road%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Rogers Kitchen 71 Camden Road London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "ma-petite-jamaica",
+      "name": "Ma Petite Jamaica",
+      "category": "Jamaican restaurant",
+      "region": "4 Inverness Street London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5394,
+        "longitude": -0.1423,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Ma Petite Jamaica 4 Inverness Street London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Camden Town Underground",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Ma%20Petite%20Jamaica%204%20Inverness%20Street%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Ma Petite Jamaica 4 Inverness Street London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "survivor-caribbean-restaurant-camden",
+      "name": "Survivor Caribbean Restaurant Camden",
+      "category": "Jamaican restaurant",
+      "region": "98 Arlington Road London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5386,
+        "longitude": -0.1434,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Survivor Caribbean Restaurant Camden 98 Arlington Road London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Camden Town Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Survivor%20Caribbean%20Restaurant%20Camden%2098%20Arlington%20Road%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Survivor Caribbean Restaurant Camden 98 Arlington Road London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "cottons-camden",
+      "name": "Cottons Camden",
+      "category": "Caribbean restaurant",
+      "region": "55 Chalk Farm Road London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5435,
+        "longitude": -0.15,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Cottons Camden 55 Chalk Farm Road London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Chalk Farm Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Cottons%20Camden%2055%20Chalk%20Farm%20Road%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Cottons Camden 55 Chalk Farm Road London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "guanabana",
+      "name": "Guanabana",
+      "category": "Caribbean restaurant",
+      "region": "85 Kentish Town Road London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5437,
+        "longitude": -0.141,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Guanabana 85 Kentish Town Road London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Camden Town Underground",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Guanabana%2085%20Kentish%20Town%20Road%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Guanabana 85 Kentish Town Road London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "turtle-bay-camden",
+      "name": "Turtle Bay Camden",
+      "category": "Caribbean restaurant",
+      "region": "10 Jamestown Road London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5397,
+        "longitude": -0.145,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Turtle Bay Camden 10 Jamestown Road London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Camden Town Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Turtle%20Bay%20Camden%2010%20Jamestown%20Road%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Turtle Bay Camden 10 Jamestown Road London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "brixton-jamaican-food-district",
+      "name": "Brixton Jamaican food district",
+      "category": "food neighborhood",
+      "region": "Brixton London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4626,
+        "longitude": -0.114,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Brixton Jamaican food district Brixton London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Brixton Underground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Brixton%20Jamaican%20food%20district%20Brixton%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Brixton Jamaican food district Brixton London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "fabric-nightclub",
+      "name": "Fabric nightclub",
+      "category": "electronic music venue",
+      "region": "Farringdon London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "bonus",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5196,
+        "longitude": -0.1024,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Fabric nightclub Farringdon London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Farringdon station",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Fabric%20nightclub%20Farringdon%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Fabric nightclub Farringdon London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "drumsheds",
+      "name": "Drumsheds",
+      "category": "electronic music venue",
+      "region": "Tottenham London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "bonus",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.607,
+        "longitude": -0.045,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Drumsheds Tottenham London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Meridian Water station",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Drumsheds%20Tottenham%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Drumsheds Tottenham London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "boiler-room-london-event",
+      "name": "Boiler Room London event",
+      "category": "music event",
+      "region": "London venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "bonus",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "unverified",
+        "geocoding_query": "Boiler Room London event London venue TBA"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "RAIL"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Event platform, not a permanent London club; location and date TBA",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Boiler%20Room%20London%20event%20London%20venue%20TBA&title=Special:MediaSearch&type=image",
+          "search_query": "Boiler Room London event London venue TBA",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "fred-again-concert",
+      "name": "Fred again concert",
+      "category": "music event",
+      "region": "London venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "bonus",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "unverified",
+        "geocoding_query": "Fred again concert London venue TBA"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "RAIL"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "No verified October 2027 London date",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Fred%20again%20concert%20London%20venue%20TBA&title=Special:MediaSearch&type=image",
+          "search_query": "Fred again concert London venue TBA",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "drum-and-bass-club-night",
+      "name": "Drum and bass club night",
+      "category": "music event",
+      "region": "London venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "bonus",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "unverified",
+        "geocoding_query": "Drum and bass club night London venue TBA"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "RAIL"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Drum%20and%20bass%20club%20night%20London%20venue%20TBA&title=Special:MediaSearch&type=image",
+          "search_query": "Drum and bass club night London venue TBA",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "live-jazz-in-london",
+      "name": "Live jazz in London",
+      "category": "music event",
+      "region": "London venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "unverified",
+        "geocoding_query": "Live jazz in London London venue TBA"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Live%20jazz%20in%20London%20London%20venue%20TBA&title=Special:MediaSearch&type=image",
+          "search_query": "Live jazz in London London venue TBA",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "warner-bros-studio-tour-london",
+      "name": "Warner Bros Studio Tour London",
+      "category": "Harry Potter studio tour",
+      "region": "Leavesden Hertfordshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.6905,
+        "longitude": -0.4176,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Warner Bros Studio Tour London Leavesden Hertfordshire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "SHUTTLE"
+        ],
+        "nearest_transit": "Watford Junction + studio shuttle",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Shuttle from Watford Junction ~15 min; studio not within 20-minute walk of station",
+      "official_or_reference_url": "https://www.wbstudiotour.co.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Warner%20Bros%20Studio%20Tour%20London%20Leavesden%20Hertfordshire&title=Special:MediaSearch&type=image",
+          "search_query": "Warner Bros Studio Tour London Leavesden Hertfordshire",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "oxford-bodleian-library",
+      "name": "Oxford Bodleian Library",
+      "category": "historic library guided tour",
+      "region": "Oxford",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.754,
+        "longitude": -1.2545,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Oxford Bodleian Library Oxford"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Oxford railway station",
+        "walk_minutes_estimate": 17,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": "https://visit.bodleian.ox.ac.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Oxford%20Bodleian%20Library%20Oxford&title=Special:MediaSearch&type=image",
+          "search_query": "Oxford Bodleian Library Oxford",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "duke-humfreys-library",
+      "name": "Duke Humfreys Library",
+      "category": "historic library",
+      "region": "Oxford",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.7541,
+        "longitude": -1.2542,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Duke Humfreys Library Oxford"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Oxford railway station",
+        "walk_minutes_estimate": 18,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Access through eligible guided Bodleian tour",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Duke%20Humfreys%20Library%20Oxford&title=Special:MediaSearch&type=image",
+          "search_query": "Duke Humfreys Library Oxford",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "divinity-school",
+      "name": "Divinity School",
+      "category": "historic architecture Harry Potter filming",
+      "region": "Oxford",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.7538,
+        "longitude": -1.2542,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Divinity School Oxford"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Oxford railway station",
+        "walk_minutes_estimate": 18,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Divinity%20School%20Oxford&title=Special:MediaSearch&type=image",
+          "search_query": "Divinity School Oxford",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "radcliffe-camera-exterior",
+      "name": "Radcliffe Camera exterior",
+      "category": "landmark",
+      "region": "Oxford",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.7541,
+        "longitude": -1.2539,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Radcliffe Camera exterior Oxford"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Oxford railway station",
+        "walk_minutes_estimate": 19,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Radcliffe%20Camera%20exterior%20Oxford&title=Special:MediaSearch&type=image",
+          "search_query": "Radcliffe Camera exterior Oxford",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "oxford-covered-market",
+      "name": "Oxford Covered Market",
+      "category": "market",
+      "region": "Oxford",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.7529,
+        "longitude": -1.256,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Oxford Covered Market Oxford"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Oxford railway station",
+        "walk_minutes_estimate": 14,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Oxford%20Covered%20Market%20Oxford&title=Special:MediaSearch&type=image",
+          "search_query": "Oxford Covered Market Oxford",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "oxford-bookshops-and-old-streets",
+      "name": "Oxford bookshops and old streets",
+      "category": "neighborhood activity",
+      "region": "Oxford city centre",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.753,
+        "longitude": -1.255,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Oxford bookshops and old streets Oxford city centre"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Oxford railway station",
+        "walk_minutes_estimate": 16,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Oxford%20bookshops%20and%20old%20streets%20Oxford%20city%20centre&title=Special:MediaSearch&type=image",
+          "search_query": "Oxford bookshops and old streets Oxford city centre",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "warwick-castle",
+      "name": "Warwick Castle",
+      "category": "medieval castle",
+      "region": "Warwick Warwickshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 52.2796,
+        "longitude": -1.5856,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Warwick Castle Warwick Warwickshire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Warwick railway station",
+        "walk_minutes_estimate": 18,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Warwick_Castle_south-east_facade.jpg",
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Warwick%20Castle%20Warwick%20Warwickshire&title=Special:MediaSearch&type=image",
+          "search_query": "Warwick Castle Warwick Warwickshire",
+          "status": "verified_image_url"
+        }
+      ]
+    },
+    {
+      "id": "windsor-castle",
+      "name": "Windsor Castle",
+      "category": "royal castle",
+      "region": "Windsor Berkshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4839,
+        "longitude": -0.6044,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Windsor Castle Windsor Berkshire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Windsor and Eton Central",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Windsor%20Castle%20Windsor%20Berkshire&title=Special:MediaSearch&type=image",
+          "search_query": "Windsor Castle Windsor Berkshire",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "windsor-town-and-riverside",
+      "name": "Windsor town and riverside",
+      "category": "neighborhood",
+      "region": "Windsor Berkshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.483,
+        "longitude": -0.607,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Windsor town and riverside Windsor Berkshire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Windsor and Eton Riverside",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Windsor%20town%20and%20riverside%20Windsor%20Berkshire&title=Special:MediaSearch&type=image",
+          "search_query": "Windsor town and riverside Windsor Berkshire",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "hampton-court-palace",
+      "name": "Hampton Court Palace",
+      "category": "Tudor palace",
+      "region": "East Molesey Surrey",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4034,
+        "longitude": -0.3378,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Hampton Court Palace East Molesey Surrey"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Hampton Court railway station",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Hampton%20Court%20Palace%20East%20Molesey%20Surrey&title=Special:MediaSearch&type=image",
+          "search_query": "Hampton Court Palace East Molesey Surrey",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "ascot-british-champions-day-2027",
+      "name": "Ascot British Champions Day 2027",
+      "category": "horse racing event",
+      "region": "Ascot Racecourse Berkshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.4103,
+        "longitude": -0.6753,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Ascot British Champions Day 2027 Ascot Racecourse Berkshire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Ascot railway station",
+        "walk_minutes_estimate": 9,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Target Saturday 2027-10-16; verify 2027 ticket calendar and gate times",
+      "official_or_reference_url": "https://www.ascot.com/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Ascot%20British%20Champions%20Day%202027%20Ascot%20Racecourse%20Berkshire&title=Special:MediaSearch&type=image",
+          "search_query": "Ascot British Champions Day 2027 Ascot Racecourse Berkshire",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "kempton-park-jump-racing",
+      "name": "Kempton Park jump racing",
+      "category": "horse racing event",
+      "region": "Sunbury-on-Thames Surrey",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4183,
+        "longitude": -0.4075,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Kempton Park jump racing Sunbury-on-Thames Surrey"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Kempton Park railway station",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Kempton%20Park%20jump%20racing%20Sunbury-on-Thames%20Surrey&title=Special:MediaSearch&type=image",
+          "search_query": "Kempton Park jump racing Sunbury-on-Thames Surrey",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "royal-ascot",
+      "name": "Royal Ascot",
+      "category": "horse racing event",
+      "region": "Ascot Berkshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4103,
+        "longitude": -0.6753,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Royal Ascot Ascot Berkshire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Ascot railway station",
+        "walk_minutes_estimate": 9,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Royal Ascot occurs in June, not October; Champions Day is the October option",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Royal%20Ascot%20Ascot%20Berkshire&title=Special:MediaSearch&type=image",
+          "search_query": "Royal Ascot Ascot Berkshire",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "epping-ongar-railway",
+      "name": "Epping Ongar Railway",
+      "category": "heritage steam railway",
+      "region": "North Weald Essex",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.721,
+        "longitude": -0.164,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Epping Ongar Railway North Weald Essex"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "HERITAGE BUS"
+        ],
+        "nearest_transit": "Epping Underground + heritage bus 339",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Bus connection essential; not a walkable interchange. Steam not on every operating day.",
+      "official_or_reference_url": "https://www.eorailway.co.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Epping%20Ongar%20Railway%20North%20Weald%20Essex&title=Special:MediaSearch&type=image",
+          "search_query": "Epping Ongar Railway North Weald Essex",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "chinnor-and-princes-risborough-railway",
+      "name": "Chinnor and Princes Risborough Railway",
+      "category": "heritage railway and tea",
+      "region": "Chinnor Oxfordshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.701,
+        "longitude": -0.908,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Chinnor and Princes Risborough Railway Chinnor Oxfordshire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "LOCAL BUS",
+          "TAXI"
+        ],
+        "nearest_transit": "Princes Risborough railway + onward connection",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Last-mile transit must be verified; steam and dining dates vary",
+      "official_or_reference_url": "https://www.chinnorrailway.co.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Chinnor%20and%20Princes%20Risborough%20Railway%20Chinnor%20Oxfordshire&title=Special:MediaSearch&type=image",
+          "search_query": "Chinnor and Princes Risborough Railway Chinnor Oxfordshire",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "cholsey-and-wallingford-railway",
+      "name": "Cholsey and Wallingford Railway",
+      "category": "heritage railway",
+      "region": "Cholsey Oxfordshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.57,
+        "longitude": -1.134,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Cholsey and Wallingford Railway Cholsey Oxfordshire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Cholsey railway station",
+        "walk_minutes_estimate": 2,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Short heritage ride; verify steam vs diesel and operating dates",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Cholsey%20and%20Wallingford%20Railway%20Cholsey%20Oxfordshire&title=Special:MediaSearch&type=image",
+          "search_query": "Cholsey and Wallingford Railway Cholsey Oxfordshire",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "bluebell-railway",
+      "name": "Bluebell Railway",
+      "category": "heritage steam railway and dining",
+      "region": "Sheffield Park East Sussex",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 50.995,
+        "longitude": -0.001,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Bluebell Railway Sheffield Park East Sussex"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "TAXI"
+        ],
+        "nearest_transit": "East Grinstead + bus/taxi to Sheffield Park",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Less convenient without car; tea timetable seasonal",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Bluebell%20Railway%20Sheffield%20Park%20East%20Sussex&title=Special:MediaSearch&type=image",
+          "search_query": "Bluebell Railway Sheffield Park East Sussex",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "severn-valley-railway",
+      "name": "Severn Valley Railway",
+      "category": "heritage steam railway and dining",
+      "region": "Kidderminster Worcestershire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 52.388,
+        "longitude": -2.251,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Severn Valley Railway Kidderminster Worcestershire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Kidderminster railway station",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Substantial detour from London/Oxford; best with overnight",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Severn%20Valley%20Railway%20Kidderminster%20Worcestershire&title=Special:MediaSearch&type=image",
+          "search_query": "Severn Valley Railway Kidderminster Worcestershire",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "afternoon-tea-at-dalloway-terrace",
+      "name": "Afternoon tea at Dalloway Terrace",
+      "category": "afternoon tea",
+      "region": "16-22 Great Russell Street London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.5174,
+        "longitude": -0.1288,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Afternoon tea at Dalloway Terrace 16-22 Great Russell Street London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Tottenham Court Road Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Afternoon%20tea%20at%20Dalloway%20Terrace%2016-22%20Great%20Russell%20Street%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Afternoon tea at Dalloway Terrace 16-22 Great Russell Street London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "afternoon-tea-at-the-clermont-charing-cross",
+      "name": "Afternoon tea at The Clermont Charing Cross",
+      "category": "afternoon tea",
+      "region": "Strand London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5081,
+        "longitude": -0.1249,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Afternoon tea at The Clermont Charing Cross Strand London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Charing Cross station",
+        "walk_minutes_estimate": 1,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Possible pairing with Hidden London tour; package not guaranteed",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Afternoon%20tea%20at%20The%20Clermont%20Charing%20Cross%20Strand%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Afternoon tea at The Clermont Charing Cross Strand London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "traditional-afternoon-tea-in-windsor",
+      "name": "Traditional afternoon tea in Windsor",
+      "category": "afternoon tea",
+      "region": "Windsor Berkshire venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "unverified",
+        "geocoding_query": "Traditional afternoon tea in Windsor Windsor Berkshire venue TBA"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Windsor and Eton Central",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Select specific hotel or tearoom before geocoding",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Traditional%20afternoon%20tea%20in%20Windsor%20Windsor%20Berkshire%20venue%20TBA&title=Special:MediaSearch&type=image",
+          "search_query": "Traditional afternoon tea in Windsor Windsor Berkshire venue TBA",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "anniversary-dinner-in-london",
+      "name": "Anniversary dinner in London",
+      "category": "dining experience",
+      "region": "London restaurant TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "unverified",
+        "geocoding_query": "Anniversary dinner in London London restaurant TBA"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Anniversary%20dinner%20in%20London%20London%20restaurant%20TBA&title=Special:MediaSearch&type=image",
+          "search_query": "Anniversary dinner in London London restaurant TBA",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "anniversary-dinner-in-windsor",
+      "name": "Anniversary dinner in Windsor",
+      "category": "dining experience",
+      "region": "Windsor restaurant TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "unverified",
+        "geocoding_query": "Anniversary dinner in Windsor Windsor restaurant TBA"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Anniversary%20dinner%20in%20Windsor%20Windsor%20restaurant%20TBA&title=Special:MediaSearch&type=image",
+          "search_query": "Anniversary dinner in Windsor Windsor restaurant TBA",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "shakespeares-globe-theatre",
+      "name": "Shakespeares Globe theatre",
+      "category": "theatre",
+      "region": "Bankside London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5081,
+        "longitude": -0.0972,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Shakespeares Globe theatre Bankside London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Blackfriars station",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Shakespeares%20Globe%20theatre%20Bankside%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Shakespeares Globe theatre Bankside London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "sam-wanamaker-playhouse",
+      "name": "Sam Wanamaker Playhouse",
+      "category": "candlelit theatre",
+      "region": "Shakespeares Globe London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5081,
+        "longitude": -0.0972,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Sam Wanamaker Playhouse Shakespeares Globe London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Blackfriars station",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Sam%20Wanamaker%20Playhouse%20Shakespeares%20Globe%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Sam Wanamaker Playhouse Shakespeares Globe London",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "heathrow-airport",
+      "name": "Heathrow Airport",
+      "category": "airport",
+      "region": "London Heathrow",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "planned",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.47,
+        "longitude": -0.4543,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Heathrow Airport London Heathrow"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "ELIZABETH LINE",
+          "RAIL"
+        ],
+        "nearest_transit": "Heathrow terminals",
+        "walk_minutes_estimate": 0,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "Flight booking required, airport location not a sightseeing attraction",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Heathrow%20Airport%20London%20Heathrow&title=Special:MediaSearch&type=image",
+          "search_query": "Heathrow Airport London Heathrow",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "game-of-thrones-studio-tour",
+      "name": "Game of Thrones Studio Tour",
+      "category": "film studio experience",
+      "region": "Banbridge Northern Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 54.347,
+        "longitude": -6.26,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Game of Thrones Studio Tour Banbridge Northern Ireland"
+      },
+      "access": {
+        "modes": [
+          "BUS",
+          "TAXI"
+        ],
+        "nearest_transit": "No convenient rail station",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Game%20of%20Thrones%20Studio%20Tour%20Banbridge%20Northern%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Game of Thrones Studio Tour Banbridge Northern Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "carrickfergus-castle",
+      "name": "Carrickfergus Castle",
+      "category": "castle",
+      "region": "Carrickfergus Northern Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 54.714,
+        "longitude": -5.806,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Carrickfergus Castle Carrickfergus Northern Ireland"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Carrickfergus rail station",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Carrickfergus%20Castle%20Carrickfergus%20Northern%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Carrickfergus Castle Carrickfergus Northern Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "blarney-castle",
+      "name": "Blarney Castle",
+      "category": "castle",
+      "region": "Blarney County Cork Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.929,
+        "longitude": -8.571,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Blarney Castle Blarney County Cork Ireland"
+      },
+      "access": {
+        "modes": [
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Cork city bus to Blarney",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Blarney%20Castle%20Blarney%20County%20Cork%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Blarney Castle Blarney County Cork Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "bunratty-castle-medieval-banquet",
+      "name": "Bunratty Castle Medieval Banquet",
+      "category": "medieval banquet",
+      "region": "Bunratty County Clare Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 52.696,
+        "longitude": -8.812,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Bunratty Castle Medieval Banquet Bunratty County Clare Ireland"
+      },
+      "access": {
+        "modes": [
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Bus to Bunratty village",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Bunratty%20Castle%20Medieval%20Banquet%20Bunratty%20County%20Clare%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Bunratty Castle Medieval Banquet Bunratty County Clare Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "killarney-jaunting-car-ride",
+      "name": "Killarney jaunting car ride",
+      "category": "horse carriage activity",
+      "region": "Killarney Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 52.059,
+        "longitude": -9.507,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Killarney jaunting car ride Killarney Ireland"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Killarney rail station",
+        "walk_minutes_estimate": 15,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Killarney%20jaunting%20car%20ride%20Killarney%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Killarney jaunting car ride Killarney Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "cliffs-of-moher",
+      "name": "Cliffs of Moher",
+      "category": "landscape",
+      "region": "County Clare Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 52.971,
+        "longitude": -9.426,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Cliffs of Moher County Clare Ireland"
+      },
+      "access": {
+        "modes": [
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Bus to visitor centre",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Cliffs%20of%20Moher%20County%20Clare%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Cliffs of Moher County Clare Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "giants-causeway",
+      "name": "Giants Causeway",
+      "category": "landscape",
+      "region": "County Antrim Northern Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 55.24,
+        "longitude": -6.512,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Giants Causeway County Antrim Northern Ireland"
+      },
+      "access": {
+        "modes": [
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Bus to visitor centre",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Giants%20Causeway%20County%20Antrim%20Northern%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Giants Causeway County Antrim Northern Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "dark-hedges",
+      "name": "Dark Hedges",
+      "category": "Game of Thrones landscape",
+      "region": "Ballymoney Northern Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 55.134,
+        "longitude": -6.38,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Dark Hedges Ballymoney Northern Ireland"
+      },
+      "access": {
+        "modes": [
+          "BUS",
+          "TAXI"
+        ],
+        "nearest_transit": "Limited public transit",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Dark%20Hedges%20Ballymoney%20Northern%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Dark Hedges Ballymoney Northern Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "dunluce-castle",
+      "name": "Dunluce Castle",
+      "category": "castle",
+      "region": "Portrush Northern Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 55.21,
+        "longitude": -6.579,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Dunluce Castle Portrush Northern Ireland"
+      },
+      "access": {
+        "modes": [
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Bus near Dunluce Castle",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Dunluce%20Castle%20Portrush%20Northern%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Dunluce Castle Portrush Northern Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "trinity-college-old-library",
+      "name": "Trinity College Old Library",
+      "category": "historic library",
+      "region": "Dublin Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 53.3438,
+        "longitude": -6.2546,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Trinity College Old Library Dublin Ireland"
+      },
+      "access": {
+        "modes": [
+          "TRAM",
+          "WALK"
+        ],
+        "nearest_transit": "Trinity Luas stop",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Trinity%20College%20Old%20Library%20Dublin%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Trinity College Old Library Dublin Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "temple-bar-music-district",
+      "name": "Temple Bar music district",
+      "category": "music neighborhood",
+      "region": "Dublin Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 53.3455,
+        "longitude": -6.264,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Temple Bar music district Dublin Ireland"
+      },
+      "access": {
+        "modes": [
+          "TRAM",
+          "WALK"
+        ],
+        "nearest_transit": "Jervis Luas stop",
+        "walk_minutes_estimate": 9,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Temple%20Bar%20music%20district%20Dublin%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Temple Bar music district Dublin Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "galway-live-music",
+      "name": "Galway live music",
+      "category": "music neighborhood",
+      "region": "Galway Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 53.272,
+        "longitude": -9.054,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Galway live music Galway Ireland"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Galway rail station",
+        "walk_minutes_estimate": 12,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Galway%20live%20music%20Galway%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Galway live music Galway Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "howth-coastal-excursion",
+      "name": "Howth coastal excursion",
+      "category": "coastal activity",
+      "region": "Howth Dublin Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 53.389,
+        "longitude": -6.07,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Howth coastal excursion Howth Dublin Ireland"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Howth DART station",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Howth%20coastal%20excursion%20Howth%20Dublin%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Howth coastal excursion Howth Dublin Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "killarney-national-park",
+      "name": "Killarney National Park",
+      "category": "landscape",
+      "region": "Killarney Ireland",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 52.016,
+        "longitude": -9.52,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Killarney National Park Killarney Ireland"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS"
+        ],
+        "nearest_transit": "Killarney railway + onward bus",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Killarney%20National%20Park%20Killarney%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Killarney National Park Killarney Ireland",
+          "status": "image_lookup_required"
+        }
+      ]
+    },
+    {
+      "id": "traditional-irish-music-and-dance-show",
+      "name": "Traditional Irish music and dance show",
+      "category": "performance",
+      "region": "Dublin or Belfast venue TBA",
+      "country": "Ireland",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "unverified",
+        "geocoding_query": "Traditional Irish music and dance show Dublin or Belfast venue TBA"
+      },
+      "access": {
+        "modes": [
+          "WALK",
+          "BUS"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Walk time is an approximate planning estimate; validate using routing data. If transit requires a connecting bus, nearest transit describes the last usable stop."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Book timed admission or tickets in advance",
+      "description": "",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Traditional%20Irish%20music%20and%20dance%20show%20Dublin%20or%20Belfast%20venue%20TBA&title=Special:MediaSearch&type=image",
+          "search_query": "Traditional Irish music and dance show Dublin or Belfast venue TBA",
+          "status": "image_lookup_required"
+        }
+      ]
+    }
+  ]
+}

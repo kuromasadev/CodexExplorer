@@ -1,5 +1,5 @@
 
-name: Deploy Disney 2026 Dashboard
+name: Deploy CodexExplorer planners
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
       - main
     paths:
       - 'disney/**'
+      - 'london/**'
       - '.github/workflows/disney-pages.yml'
 
   workflow_dispatch:
@@ -35,13 +36,26 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
+      - name: Set up Node for London checks
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify London planner
+        working-directory: london
+        run: |
+          npm run check
+          npm test
+
       # Preserve project folders so each site has its own URL beneath CodexExplorer.
       - name: Assemble project sites
         run: |
           mkdir -p _site
           cp -a disney _site/disney
+          mkdir -p _site/london
+          cp -a london/public/. _site/london/
 
-      - name: Upload Disney dashboard
+      - name: Upload project sites
         uses: actions/upload-pages-artifact@v4
         with:
           path: ./_site
