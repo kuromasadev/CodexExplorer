@@ -8,6 +8,7 @@ on:
     paths:
       - 'disney/**'
       - 'london/**'
+      - 'Library/**'
       - '.github/workflows/disney-pages.yml'
 
   workflow_dispatch:
@@ -54,6 +55,8 @@ jobs:
           cp -a disney _site/disney
           mkdir -p _site/london
           cp -a london/public/. _site/london/
+          cp -a Library _site/Library
+          test -s _site/Library/index.html
 
       - name: Upload project sites
         uses: actions/upload-pages-artifact@v4
