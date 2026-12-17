@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "England 15th anniversary 2027",
-  "generated_date": "2026-10-18",
+  "generated_date": "2026-12-17",
   "travel_dates": {
     "departure": "2027-10-09",
     "arrival_uk": "2027-10-10",
@@ -16,12 +16,17 @@
     "2027 timetables and performances are generally unconfirmed.",
     "Image objects include Wikimedia Commons image search links for every item. image.url is null unless a specific image URL was verified; do not assume search_url is a direct image.",
     "Ireland entries are historical discussion only and explicitly excluded from the England trip.",
-    "Event and generic experience coordinates are null when venue not determined."
+    "Event and generic experience coordinates are null when venue not determined.",
+    "Updated 2026-12-17: merged the earlier anniversary discussion, all 14 saved Google Maps places (3 existing matches, 11 additions), and friend recommendations. Source tags identify provenance; candidate entries are not chosen activities. A compressed six-night stay was discussed, but the website's existing ten-day planning canvas/dates and saved itinerary format are retained until explicitly changed.",
+    "The Frenchie is the likely duck burger stall. The friend's ambiguous 'great babies of London' restaurant name was not identifiable and was not invented. Shoreditch and Tower Bridge are separate neighborhoods; Park Row's original site is closed. Scotland and Ireland alternatives are excluded from the England itinerary."
   ],
   "summary": {
-    "total_entries": 93,
-    "england_entries": 78,
-    "ireland_discussed_but_excluded": 15
+    "total_entries": 138,
+    "england_entries": 119,
+    "ireland_discussed_but_excluded": 17,
+    "scotland_discussed_but_excluded": 2,
+    "google_maps_entries": 14,
+    "friend_recommendation_entries": 19
   },
   "attractions": [
     {
@@ -52,7 +57,7 @@
       "best_time": "PM",
       "reservation_needed": "NO",
       "reservation_guidance": "Walk-in generally possible; confirm opening hours",
-      "description": "",
+      "description": "Friend recommended the central theatre district.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -61,6 +66,9 @@
           "search_query": "Covent Garden London",
           "status": "verified_image_url"
         }
+      ],
+      "source_tags": [
+        "friend_recommendation"
       ]
     },
     {
@@ -130,7 +138,7 @@
       "best_time": "PM",
       "reservation_needed": "NO",
       "reservation_guidance": "Walk-in generally possible; confirm opening hours",
-      "description": "",
+      "description": "Friend recommended Soho for restaurants and theatre.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -139,6 +147,9 @@
           "search_query": "Soho London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "friend_recommendation"
       ]
     },
     {
@@ -460,8 +471,8 @@
       "region": "Palace Theatre London",
       "country": "United Kingdom",
       "trip_scope": "england",
-      "priority": "medium",
-      "planning_status": "candidate",
+      "priority": "high",
+      "planning_status": "planned",
       "location": {
         "latitude": 51.5133,
         "longitude": -0.1294,
@@ -481,7 +492,7 @@
       "best_time": "PM",
       "reservation_needed": "YES",
       "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "Two-part production; substantial time commitment",
+      "description": "Two-part production; substantial time commitment Ranked anniversary preference; not a booking.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -490,6 +501,9 @@
           "search_query": "Harry Potter and the Cursed Child Palace Theatre London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
       ]
     },
     {
@@ -520,7 +534,7 @@
       "best_time": "AM",
       "reservation_needed": "NO",
       "reservation_guidance": "Walk-in generally possible; confirm opening hours",
-      "description": "",
+      "description": "Friend considers Buckingham Palace a must; exterior is practical in October.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -529,6 +543,9 @@
           "search_query": "Buckingham Palace exterior London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "friend_recommendation"
       ]
     },
     {
@@ -794,7 +811,7 @@
       "best_time": "PM",
       "reservation_needed": "NO",
       "reservation_guidance": "Walk-in generally possible; confirm opening hours",
-      "description": "",
+      "description": "Friend recommended the Tower Bridge area.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -803,6 +820,9 @@
           "search_query": "Tower Bridge London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "friend_recommendation"
       ]
     },
     {
@@ -833,7 +853,7 @@
       "best_time": "AM",
       "reservation_needed": "YES",
       "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "",
+      "description": "Friend recommended the Tower of London / City area.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -842,6 +862,9 @@
           "search_query": "Tower of London London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "friend_recommendation"
       ]
     },
     {
@@ -912,7 +935,7 @@
       "best_time": "AM",
       "reservation_needed": "NO",
       "reservation_guidance": "Walk-in generally possible; confirm opening hours",
-      "description": "",
+      "description": "Saved for market shopping.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -921,6 +944,9 @@
           "search_query": "Leadenhall Market City of London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "google_maps"
       ]
     },
     {
@@ -971,7 +997,7 @@
       "country": "United Kingdom",
       "trip_scope": "england",
       "priority": "high",
-      "planning_status": "candidate",
+      "planning_status": "planned",
       "location": {
         "latitude": 51.5308,
         "longitude": -0.1238,
@@ -992,7 +1018,7 @@
       "best_time": "AM",
       "reservation_needed": "NO",
       "reservation_guidance": "Walk-in generally possible; confirm opening hours",
-      "description": "Photo queue can be lengthy; paid photo optional",
+      "description": "Photo queue can be lengthy; paid photo optional Ranked anniversary preference; not a booking.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -1001,6 +1027,9 @@
           "search_query": "Kings Cross Platform 9 3/4 Kings Cross Station London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
       ]
     },
     {
@@ -1109,7 +1138,7 @@
       "best_time": "PM",
       "reservation_needed": "YES",
       "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "",
+      "description": "Saved for BBC Radio live audience opportunities; verify programme and ticket release.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -1118,6 +1147,9 @@
           "search_query": "BBC Radio Theatre BBC Broadcasting House London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "google_maps"
       ]
     },
     {
@@ -1342,7 +1374,7 @@
       "best_time": "AM",
       "reservation_needed": "YES",
       "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "",
+      "description": "Ranked anniversary preference; not a booking.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -1351,6 +1383,9 @@
           "search_query": "Tottenham Hotspur Stadium Tour Tottenham London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
       ]
     },
     {
@@ -1361,7 +1396,7 @@
       "country": "United Kingdom",
       "trip_scope": "england",
       "priority": "medium",
-      "planning_status": "candidate",
+      "planning_status": "schedule_dependent",
       "location": {
         "latitude": 51.6043,
         "longitude": -0.0662,
@@ -1400,7 +1435,7 @@
       "country": "United Kingdom",
       "trip_scope": "england",
       "priority": "excluded",
-      "planning_status": "candidate",
+      "planning_status": "excluded",
       "location": {
         "latitude": 51.6043,
         "longitude": -0.0662,
@@ -1947,7 +1982,7 @@
       "country": "United Kingdom",
       "trip_scope": "england",
       "priority": "bonus",
-      "planning_status": "candidate",
+      "planning_status": "schedule_dependent",
       "location": {
         "latitude": null,
         "longitude": null,
@@ -2045,7 +2080,7 @@
       "best_time": "ALL DAY",
       "reservation_needed": "YES",
       "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "Shuttle from Watford Junction ~15 min; studio not within 20-minute walk of station",
+      "description": "Shuttle from Watford Junction ~15 min; studio not within 20-minute walk of station Ranked anniversary preference; not a booking.",
       "official_or_reference_url": "https://www.wbstudiotour.co.uk/",
       "images": [
         {
@@ -2054,6 +2089,9 @@
           "search_query": "Warner Bros Studio Tour London Leavesden Hertfordshire",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
       ]
     },
     {
@@ -2063,8 +2101,8 @@
       "region": "Oxford",
       "country": "United Kingdom",
       "trip_scope": "england",
-      "priority": "medium",
-      "planning_status": "candidate",
+      "priority": "high",
+      "planning_status": "planned",
       "location": {
         "latitude": 51.754,
         "longitude": -1.2545,
@@ -2083,8 +2121,8 @@
       },
       "best_time": "AM",
       "reservation_needed": "YES",
-      "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "",
+      "reservation_guidance": "Book a guided Bodleian tour including Duke Humfrey’s Library and Divinity School; verify tour contents and October 2027 dates. Treat as one linked booking.",
+      "description": "Ranked anniversary preference; not a booking.",
       "official_or_reference_url": "https://visit.bodleian.ox.ac.uk/",
       "images": [
         {
@@ -2093,6 +2131,9 @@
           "search_query": "Oxford Bodleian Library Oxford",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
       ]
     },
     {
@@ -2102,8 +2143,8 @@
       "region": "Oxford",
       "country": "United Kingdom",
       "trip_scope": "england",
-      "priority": "medium",
-      "planning_status": "candidate",
+      "priority": "high",
+      "planning_status": "planned",
       "location": {
         "latitude": 51.7541,
         "longitude": -1.2542,
@@ -2122,8 +2163,8 @@
       },
       "best_time": "AM",
       "reservation_needed": "YES",
-      "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "Access through eligible guided Bodleian tour",
+      "reservation_guidance": "Book a guided Bodleian tour including Duke Humfrey’s Library and Divinity School; verify tour contents and October 2027 dates. Treat as one linked booking.",
+      "description": "Access through eligible guided Bodleian tour Ranked anniversary preference; not a booking.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -2132,6 +2173,9 @@
           "search_query": "Duke Humfreys Library Oxford",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
       ]
     },
     {
@@ -2141,8 +2185,8 @@
       "region": "Oxford",
       "country": "United Kingdom",
       "trip_scope": "england",
-      "priority": "medium",
-      "planning_status": "candidate",
+      "priority": "high",
+      "planning_status": "planned",
       "location": {
         "latitude": 51.7538,
         "longitude": -1.2542,
@@ -2161,8 +2205,8 @@
       },
       "best_time": "AM",
       "reservation_needed": "YES",
-      "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "",
+      "reservation_guidance": "Book a guided Bodleian tour including Duke Humfrey’s Library and Divinity School; verify tour contents and October 2027 dates. Treat as one linked booking.",
+      "description": "Ranked anniversary preference; not a booking.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -2171,6 +2215,9 @@
           "search_query": "Divinity School Oxford",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
       ]
     },
     {
@@ -2337,7 +2384,7 @@
       "country": "United Kingdom",
       "trip_scope": "england",
       "priority": "medium",
-      "planning_status": "candidate",
+      "planning_status": "schedule_dependent",
       "location": {
         "latitude": 51.4839,
         "longitude": -0.6044,
@@ -2788,7 +2835,7 @@
       "best_time": "PM",
       "reservation_needed": "YES",
       "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "",
+      "description": "Ranked anniversary preference; not a booking.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -2797,6 +2844,9 @@
           "search_query": "Afternoon tea at Dalloway Terrace 16-22 Great Russell Street London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
       ]
     },
     {
@@ -2984,7 +3034,7 @@
       "best_time": "PM",
       "reservation_needed": "YES",
       "reservation_guidance": "Book timed admission or tickets in advance",
-      "description": "",
+      "description": "Saved for play schedule; check October 2027.",
       "official_or_reference_url": null,
       "images": [
         {
@@ -2993,6 +3043,9 @@
           "search_query": "Shakespeares Globe theatre Bankside London",
           "status": "image_lookup_required"
         }
+      ],
+      "source_tags": [
+        "google_maps"
       ]
     },
     {
@@ -3082,7 +3135,7 @@
       "country": "Ireland",
       "trip_scope": "ireland",
       "priority": "excluded",
-      "planning_status": "candidate",
+      "planning_status": "excluded",
       "location": {
         "latitude": 54.347,
         "longitude": -6.26,
@@ -3355,7 +3408,7 @@
       "country": "Ireland",
       "trip_scope": "ireland",
       "priority": "excluded",
-      "planning_status": "candidate",
+      "planning_status": "excluded",
       "location": {
         "latitude": 55.134,
         "longitude": -6.38,
@@ -3394,7 +3447,7 @@
       "country": "Ireland",
       "trip_scope": "ireland",
       "priority": "excluded",
-      "planning_status": "candidate",
+      "planning_status": "excluded",
       "location": {
         "latitude": 55.21,
         "longitude": -6.579,
@@ -3657,6 +3710,1908 @@
           "search_query": "Traditional Irish music and dance show Dublin or Belfast venue TBA",
           "status": "image_lookup_required"
         }
+      ]
+    },
+    {
+      "id": "north-yorkshire-moors-railway",
+      "name": "North Yorkshire Moors Railway",
+      "category": "heritage_railway",
+      "region": "North Yorkshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 54.242,
+        "longitude": -0.779,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "North Yorkshire Moors Railway North Yorkshire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "TAXI",
+          "WALK"
+        ],
+        "nearest_transit": "Pickering station (heritage railway)",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Scenic heritage steam railway; confirm steam traction, service days and Pickering transfers in October 2027.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=North%20Yorkshire%20Moors%20Railway%20North%20Yorkshire&title=Special:MediaSearch&type=image",
+          "search_query": "North Yorkshire Moors Railway North Yorkshire",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "goathland-hogsmeade-station",
+      "name": "Goathland Station (Hogsmeade filming location)",
+      "category": "filming_location",
+      "region": "North Yorkshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 54.4,
+        "longitude": -0.713,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Goathland Station (Hogsmeade filming location) North Yorkshire"
+      },
+      "access": {
+        "modes": [
+          "HERITAGE_RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Goathland heritage railway station",
+        "walk_minutes_estimate": 2,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Station featured as Hogsmeade in the first Harry Potter film; pair with NYMR service.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Goathland%20Station%20%28Hogsmeade%20filming%20location%29%20North%20Yorkshire&title=Special:MediaSearch&type=image",
+          "search_query": "Goathland Station (Hogsmeade filming location) North Yorkshire",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "national-railway-museum-york",
+      "name": "National Railway Museum",
+      "category": "museum",
+      "region": "York",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 53.959,
+        "longitude": -1.096,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "National Railway Museum York"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "York railway station",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Verify opening and access arrangements",
+      "description": "Optional York rail museum; only if North Yorkshire overnight is retained.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=National%20Railway%20Museum%20York&title=Special:MediaSearch&type=image",
+          "search_query": "National Railway Museum York",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "kings-cross-station",
+      "name": "King’s Cross railway station",
+      "category": "railway_station",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.5319,
+        "longitude": -0.1239,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "King’s Cross railway station London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "King’s Cross St Pancras",
+        "walk_minutes_estimate": 0,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Verify opening and access arrangements",
+      "description": "Major rail hub, architecture, and location of Platform 9¾ trolley/shop. Friend recommends King's Cross for convenient Tube/bus access and weekend food market.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=King%E2%80%99s%20Cross%20railway%20station%20London&title=Special:MediaSearch&type=image",
+          "search_query": "King’s Cross railway station London",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion",
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "harry-potter-shop-kings-cross",
+      "name": "Harry Potter Shop at Platform 9¾",
+      "category": "shop",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "planned",
+      "location": {
+        "latitude": 51.5318,
+        "longitude": -0.1238,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Harry Potter Shop at Platform 9¾ London"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "King’s Cross St Pancras",
+        "walk_minutes_estimate": 2,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Verify opening and access arrangements",
+      "description": "Official shop adjacent to Platform 9¾ trolley photo opportunity.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Harry%20Potter%20Shop%20at%20Platform%209%C2%BE%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Harry Potter Shop at Platform 9¾ London",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "australia-house-exterior",
+      "name": "Australia House exterior (Gringotts filming)",
+      "category": "filming_location",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.513,
+        "longitude": -0.117,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Australia House exterior (Gringotts filming) London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Temple Underground",
+        "walk_minutes_estimate": 6,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Verify opening and access arrangements",
+      "description": "Exterior filming-location stop; interior generally not available for casual touring.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Australia%20House%20exterior%20%28Gringotts%20filming%29%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Australia House exterior (Gringotts filming) London",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "goodwins-court",
+      "name": "Goodwin’s Court",
+      "category": "historic_street",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.512,
+        "longitude": -0.127,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Goodwin’s Court London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Leicester Square Underground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Verify opening and access arrangements",
+      "description": "Atmospheric alley often associated with Diagon Alley aesthetics; not an official film location.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Goodwin%E2%80%99s%20Court%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Goodwin’s Court London",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "oxford-blackwells-bookshop",
+      "name": "Blackwell’s Bookshop Oxford",
+      "category": "bookshop",
+      "region": "Oxford",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.754,
+        "longitude": -1.255,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Blackwell’s Bookshop Oxford Oxford"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Oxford railway station",
+        "walk_minutes_estimate": 18,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Verify opening and access arrangements",
+      "description": "Historic bookshop near Bodleian; optional Oxford stop.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Blackwell%E2%80%99s%20Bookshop%20Oxford%20Oxford&title=Special:MediaSearch&type=image",
+          "search_query": "Blackwell’s Bookshop Oxford Oxford",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "oxford-christ-church-college",
+      "name": "Christ Church College Oxford",
+      "category": "historic_college",
+      "region": "Oxford",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.75,
+        "longitude": -1.255,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Christ Church College Oxford Oxford"
+      },
+      "access": {
+        "modes": [
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "St Aldates bus stop",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Historic Oxford college with Harry Potter filming associations; ticketed access varies.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Christ%20Church%20College%20Oxford%20Oxford&title=Special:MediaSearch&type=image",
+          "search_query": "Christ Church College Oxford Oxford",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "castle-ward-winterfell",
+      "name": "Castle Ward (Winterfell filming location)",
+      "category": "filming_location",
+      "region": "County Down, Northern Ireland",
+      "country": "United Kingdom",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "excluded",
+      "location": {
+        "latitude": 54.372,
+        "longitude": -5.579,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Castle Ward (Winterfell filming location) County Down, Northern Ireland"
+      },
+      "access": {
+        "modes": [
+          "TOUR",
+          "TAXI"
+        ],
+        "nearest_transit": "No nearby regular rail station",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Game of Thrones Winterfell location; Northern Ireland detour not included in current six-night England plan.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Castle%20Ward%20%28Winterfell%20filming%20location%29%20County%20Down%2C%20Northern%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Castle Ward (Winterfell filming location) County Down, Northern Ireland",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "tollymore-forest-got",
+      "name": "Tollymore Forest Park (Game of Thrones filming)",
+      "category": "filming_location",
+      "region": "County Down, Northern Ireland",
+      "country": "United Kingdom",
+      "trip_scope": "ireland",
+      "priority": "excluded",
+      "planning_status": "excluded",
+      "location": {
+        "latitude": 54.223,
+        "longitude": -5.946,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Tollymore Forest Park (Game of Thrones filming) County Down, Northern Ireland"
+      },
+      "access": {
+        "modes": [
+          "TOUR",
+          "TAXI"
+        ],
+        "nearest_transit": "No nearby regular rail station",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Northern Ireland filming-location alternative.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Tollymore%20Forest%20Park%20%28Game%20of%20Thrones%20filming%29%20County%20Down%2C%20Northern%20Ireland&title=Special:MediaSearch&type=image",
+          "search_query": "Tollymore Forest Park (Game of Thrones filming) County Down, Northern Ireland",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "amberley-castle-hotel",
+      "name": "Amberley Castle Hotel",
+      "category": "castle_hotel",
+      "region": "West Sussex",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 50.907,
+        "longitude": -0.538,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Amberley Castle Hotel West Sussex"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TAXI",
+          "WALK"
+        ],
+        "nearest_transit": "Amberley railway station",
+        "walk_minutes_estimate": 20,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Atmospheric medieval castle hotel; verify individual historic room style before booking.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Amberley%20Castle%20Hotel%20West%20Sussex&title=Special:MediaSearch&type=image",
+          "search_query": "Amberley Castle Hotel West Sussex",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "thornbury-castle-hotel",
+      "name": "Thornbury Castle Hotel",
+      "category": "castle_hotel",
+      "region": "South Gloucestershire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.608,
+        "longitude": -2.526,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Thornbury Castle Hotel South Gloucestershire"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TAXI"
+        ],
+        "nearest_transit": "No convenient rail station",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Tudor castle hotel with historic-feeling rooms; significant detour from London.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Thornbury%20Castle%20Hotel%20South%20Gloucestershire&title=Special:MediaSearch&type=image",
+          "search_query": "Thornbury Castle Hotel South Gloucestershire",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "leeds-castle-kent",
+      "name": "Leeds Castle",
+      "category": "castle",
+      "region": "Kent",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.249,
+        "longitude": -0.63,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Leeds Castle Kent"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TAXI",
+          "BUS"
+        ],
+        "nearest_transit": "No convenient station within 20 min walk",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Historic castle with limited castle-room accommodation; distinguish castle bedrooms from other estate lodging.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Leeds%20Castle%20Kent&title=Special:MediaSearch&type=image",
+          "search_query": "Leeds Castle Kent",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "langley-castle-hotel",
+      "name": "Langley Castle Hotel",
+      "category": "castle_hotel",
+      "region": "Northumberland",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 54.97,
+        "longitude": -2.261,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Langley Castle Hotel Northumberland"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TAXI"
+        ],
+        "nearest_transit": "No convenient rail station",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Castle hotel considered, but modern room aesthetics less preferred.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Langley%20Castle%20Hotel%20Northumberland&title=Special:MediaSearch&type=image",
+          "search_query": "Langley Castle Hotel Northumberland",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "kielder-observatory",
+      "name": "Kielder Observatory",
+      "category": "stargazing",
+      "region": "Northumberland",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 55.233,
+        "longitude": -2.585,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Kielder Observatory Northumberland"
+      },
+      "access": {
+        "modes": [
+          "CAR",
+          "TAXI"
+        ],
+        "nearest_transit": "No convenient public transit",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Dark sky experience; weather dependent and far from six-night London base.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Kielder%20Observatory%20Northumberland&title=Special:MediaSearch&type=image",
+          "search_query": "Kielder Observatory Northumberland",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "jacobite-steam-train",
+      "name": "Jacobite Steam Train",
+      "category": "heritage_railway",
+      "region": "Scottish Highlands",
+      "country": "United Kingdom",
+      "trip_scope": "scotland",
+      "priority": "excluded",
+      "planning_status": "excluded",
+      "location": {
+        "latitude": 56.819,
+        "longitude": -5.106,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Jacobite Steam Train Scottish Highlands"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Fort William railway station",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Iconic Hogwarts Express-inspired scenic train; requires a substantial Scotland detour.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Jacobite%20Steam%20Train%20Scottish%20Highlands&title=Special:MediaSearch&type=image",
+          "search_query": "Jacobite Steam Train Scottish Highlands",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "edinburgh-castle",
+      "name": "Edinburgh Castle",
+      "category": "castle",
+      "region": "Edinburgh",
+      "country": "United Kingdom",
+      "trip_scope": "scotland",
+      "priority": "excluded",
+      "planning_status": "excluded",
+      "location": {
+        "latitude": 55.9486,
+        "longitude": -3.2008,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Edinburgh Castle Edinburgh"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Edinburgh Waverley station",
+        "walk_minutes_estimate": 17,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Scottish castle option; requires more nights.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Edinburgh%20Castle%20Edinburgh&title=Special:MediaSearch&type=image",
+          "search_query": "Edinburgh Castle Edinburgh",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "bath-roman-baths",
+      "name": "Roman Baths",
+      "category": "historic_site",
+      "region": "Bath",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.381,
+        "longitude": -2.359,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Roman Baths Bath"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Bath Spa railway station",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Optional Bath attraction; currently not selected.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Roman%20Baths%20Bath&title=Special:MediaSearch&type=image",
+          "search_query": "Roman Baths Bath",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "ceremony-of-the-keys",
+      "name": "Ceremony of the Keys at Tower of London",
+      "category": "ceremony",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.508,
+        "longitude": -0.076,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Ceremony of the Keys at Tower of London London"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Tower Hill Underground",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "Limited-capacity evening Tower ceremony; subject to availability.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Ceremony%20of%20the%20Keys%20at%20Tower%20of%20London%20London&title=Special:MediaSearch&type=image",
+          "search_query": "Ceremony of the Keys at Tower of London London",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "medieval-themed-dinner",
+      "name": "Medieval-themed dinner or banquet (venue TBD)",
+      "category": "dining_experience",
+      "region": "London or York",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Medieval-themed dinner or banquet (venue TBD) London or York"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Transit and access are approximate; verify routes and 2027 operation."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance reservation recommended; verify October 2027 schedule",
+      "description": "No verified regular venue for October 2027; do not treat as bookable.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Medieval-themed%20dinner%20or%20banquet%20%28venue%20TBD%29%20London%20or%20York&title=Special:MediaSearch&type=image",
+          "search_query": "Medieval-themed dinner or banquet (venue TBD) London or York",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "prior_trip_discussion"
+      ]
+    },
+    {
+      "id": "severndroog-castle-tearoom",
+      "name": "Severndroog Castle and Tearoom",
+      "category": "castle historic site",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.469,
+        "longitude": 0.055,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Severndroog Castle, Castlewood Drive, London SE18 3RT, UK"
+      },
+      "access": {
+        "modes": [
+          "BUS",
+          "WALK",
+          "TAXI"
+        ],
+        "nearest_transit": "Shooter's Hill / Castlewood bus stops",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Check Sunday tower tickets and weather; tea room is separate.",
+      "description": "Woodland Gothic tower with viewing platform and café; not an inhabited royal castle. Current public gallery/platform opening is Sunday; tea room Thursday–Sunday.",
+      "official_or_reference_url": "https://severndroogcastle.org.uk/visit/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Severndroog%20Castle%2C%20Castlewood%20Drive%2C%20London%20SE18%203RT%2C%20UK&title=Special:MediaSearch&type=image",
+          "search_query": "Severndroog Castle, Castlewood Drive, London SE18 3RT, UK",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "guildhall",
+      "name": "Guildhall Great Hall",
+      "category": "historic architecture",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5157,
+        "longitude": -0.0919,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Guildhall Great Hall, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Bank Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Cathedral-like medieval civic hall; great for the fantasy architecture theme. Monthly guided tours depend on civic meetings; gallery and Roman amphitheatre are separate alternatives.",
+      "official_or_reference_url": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-great-hall",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Guildhall%20Great%20Hall%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Guildhall Great Hall, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "museum-of-illusions-london",
+      "name": "Museum of Illusions London",
+      "category": "museum",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5165,
+        "longitude": -0.131,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Museum of Illusions London, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Tottenham Court Road Underground",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Interactive optical illusions and photo rooms. Address: 15–17 Tottenham Court Road.",
+      "official_or_reference_url": "https://moilondon.uk/contact-us/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Museum%20of%20Illusions%20London%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Museum of Illusions London, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "design-museum",
+      "name": "The Design Museum",
+      "category": "museum",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4998,
+        "longitude": -0.2,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "The Design Museum, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "High Street Kensington Underground",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Book paid exhibitions ahead; free permanent displays do not require a ticket.",
+      "description": "Free permanent design exhibition; paid temporary exhibitions. West London.",
+      "official_or_reference_url": "https://designmuseum.org/plan-your-visit/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=The%20Design%20Museum%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "The Design Museum, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "brockwell-park-miniature-railway",
+      "name": "Brockwell Park Miniature Railway",
+      "category": "heritage railway",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 51.4529,
+        "longitude": -0.1027,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Brockwell Park Miniature Railway, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Herne Hill railway station",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "October Sundays only on published 2027 schedule; recheck operator.",
+      "description": "Saved as a miniature train experience. Temporarily closed for winter; operator publishes Sundays-only October 2027 service (weather permitting). Short ride, not a countryside steam train.",
+      "official_or_reference_url": "https://www.travelbpmr.com/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Brockwell%20Park%20Miniature%20Railway%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Brockwell Park Miniature Railway, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "wizards-and-spells",
+      "name": "Wizards & Spells",
+      "category": "shop",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5137,
+        "longitude": -0.1577,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Wizards & Spells, 484–486 Oxford Street, London W1C 1NA, UK"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Marble Arch Underground",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Fantasy merchandise shop reported at 484–486 Oxford Street; confirm it is still trading closer to your trip.",
+      "official_or_reference_url": "https://www.corner.inc/place/p4b91crGSWMG",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Wizards%20%26%20Spells%2C%20484%E2%80%93486%20Oxford%20Street%2C%20London%20W1C%201NA%2C%20UK&title=Special:MediaSearch&type=image",
+          "search_query": "Wizards & Spells, 484–486 Oxford Street, London W1C 1NA, UK",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "koko-camden",
+      "name": "KOKO",
+      "category": "music event",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 51.5348,
+        "longitude": -0.1386,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "KOKO, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Mornington Crescent Underground",
+        "walk_minutes_estimate": 2,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Historic Camden theatre housing live music and club events. Saved for R&B; drum-and-bass only if a suitable event is announced.",
+      "official_or_reference_url": "https://www.koko.co.uk/faqs",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=KOKO%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "KOKO, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "potters-fields-park",
+      "name": "Potters Fields Park",
+      "category": "park",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.504,
+        "longitude": -0.0803,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Potters Fields Park, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "London Bridge Underground",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Riverside lawns and Tower Bridge views; saved as an architecture/project reference. Combine with Tower Bridge and Borough Market.",
+      "official_or_reference_url": "https://pottersfields.co.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Potters%20Fields%20Park%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Potters Fields Park, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "national-theatre",
+      "name": "National Theatre",
+      "category": "theatre",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 51.5071,
+        "longitude": -0.1135,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "National Theatre, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Waterloo Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "South Bank stage productions; check October 2027 play calendar.",
+      "official_or_reference_url": "https://www.nationaltheatre.org.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=National%20Theatre%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "National Theatre, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "british-museum",
+      "name": "British Museum",
+      "category": "museum",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5194,
+        "longitude": -0.1269,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "British Museum, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Russell Square Underground",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Saved for Greek galleries and architecture. Free general admission; consider booking. Excellent literary-history connection for R. F. Kuang fans.",
+      "official_or_reference_url": "https://www.britishmuseum.org/visit",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=British%20Museum%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "British Museum, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "regents-park",
+      "name": "The Regent’s Park",
+      "category": "park",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.531,
+        "longitude": -0.156,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "The Regent’s Park, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Regent's Park Underground",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Garden walks and landscape; optional low-key break.",
+      "official_or_reference_url": "https://www.royalparks.org.uk/visit/parks/the-regents-park-primrose-hill",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=The%20Regent%E2%80%99s%20Park%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "The Regent’s Park, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "google_maps"
+      ]
+    },
+    {
+      "id": "shoreditch",
+      "name": "Shoreditch",
+      "category": "neighborhood",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5255,
+        "longitude": -0.0775,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Shoreditch, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Shoreditch High Street Overground",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Likely interpretation of friend's 'shortage' area; separate from Tower Bridge (east rather than riverside). Restaurants and markets; no need to stay here.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Shoreditch%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Shoreditch, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "tower-bridge-shad-thames",
+      "name": "Tower Bridge / Shad Thames riverside",
+      "category": "neighborhood",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5038,
+        "longitude": -0.0757,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Tower Bridge / Shad Thames riverside, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "London Bridge Underground",
+        "walk_minutes_estimate": 12,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "South-bank riverside and historic warehouses, a walk from Potters Fields; possible romantic evening without changing hotels.",
+      "official_or_reference_url": "https://pottersfields.co.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Tower%20Bridge%20%2F%20Shad%20Thames%20riverside%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Tower Bridge / Shad Thames riverside, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "south-kensington",
+      "name": "South Kensington",
+      "category": "neighborhood",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4941,
+        "longitude": -0.1738,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "South Kensington, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "South Kensington Underground",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Elegant museum and restaurant quarter, more convenient for west-London visits than Tottenham.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=South%20Kensington%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "South Kensington, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "notting-hill",
+      "name": "Notting Hill",
+      "category": "neighborhood",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5095,
+        "longitude": -0.1964,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Notting Hill, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Notting Hill Gate Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Pretty residential streets and Portobello Road; optional dining and walking.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Notting%20Hill%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Notting Hill, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "marylebone",
+      "name": "Marylebone",
+      "category": "neighborhood",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5197,
+        "longitude": -0.1518,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Marylebone, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Baker Street Underground",
+        "walk_minutes_estimate": 9,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Central-west village-like streets, restaurants and access to Regent’s Park; potential hotel area.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Marylebone%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Marylebone, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "canopy-market",
+      "name": "Canopy Market",
+      "category": "market",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5357,
+        "longitude": -0.1246,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Canopy Market, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "King's Cross St Pancras",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Covered food and makers' market near Granary Square. Full market currently Friday–Sunday; verify schedule.",
+      "official_or_reference_url": "https://canopymarket.co.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Canopy%20Market%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Canopy Market, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "the-frenchie-canopy-market",
+      "name": "The Frenchie — duck confit burger",
+      "category": "dining experience",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "high",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5357,
+        "longitude": -0.1246,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "The Frenchie — duck confit burger, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "King's Cross St Pancras",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in market stall; recheck trader days.",
+      "description": "Likely the stall your friend remembered: listed by Canopy Market for duck confit burgers (usual days Wed–Sun as of 2026). Confirm vendor roster.",
+      "official_or_reference_url": "https://canopymarket.co.uk/traders/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=The%20Frenchie%20%E2%80%94%20duck%20confit%20burger%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "The Frenchie — duck confit burger, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "duck-and-waffle",
+      "name": "Duck & Waffle (Heron Tower)",
+      "category": "dining experience",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5163,
+        "longitude": -0.0805,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Duck & Waffle (Heron Tower), London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Liverpool Street Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "High-floor skyline dining; possible anniversary breakfast or dinner. No alcohol necessary.",
+      "official_or_reference_url": "https://duckandwaffle.com/london/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Duck%20%26%20Waffle%20(Heron%20Tower)%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Duck & Waffle (Heron Tower), London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "sushisamba-heron-tower",
+      "name": "SUSHISAMBA — Heron Tower",
+      "category": "dining experience",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5163,
+        "longitude": -0.0805,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "SUSHISAMBA — Heron Tower, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Liverpool Street Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Skyline Japanese-Brazilian-Peruvian dining, optional special meal near Leadenhall.",
+      "official_or_reference_url": "https://www.sushisamba.com/locations/london-heron-tower",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=SUSHISAMBA%20%E2%80%94%20Heron%20Tower%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "SUSHISAMBA — Heron Tower, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "sushisamba-covent-garden",
+      "name": "SUSHISAMBA — Covent Garden",
+      "category": "dining experience",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5117,
+        "longitude": -0.123,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "SUSHISAMBA — Covent Garden, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Covent Garden Underground",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Sister branch in Covent Garden Market Building; more convenient before a West End show.",
+      "official_or_reference_url": "https://www.sushisamba.com/contact",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=SUSHISAMBA%20%E2%80%94%20Covent%20Garden%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "SUSHISAMBA — Covent Garden, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "buckingham-palace-state-rooms",
+      "name": "Buckingham Palace State Rooms",
+      "category": "royal palace",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "medium",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 51.5013,
+        "longitude": -0.1419,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Buckingham Palace State Rooms, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Green Park Underground",
+        "walk_minutes_estimate": 12,
+        "near_transit": "YES",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "October regular public access is not guaranteed. Watch for limited guided tours; exterior visit is the fallback.",
+      "official_or_reference_url": "https://www.rct.uk/visit/buckingham-palace",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Buckingham%20Palace%20State%20Rooms%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Buckingham Palace State Rooms, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "cotswolds-villages",
+      "name": "Cotswolds villages",
+      "category": "neighborhood",
+      "region": "Cotswolds",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "excluded",
+      "planning_status": "excluded",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Cotswolds villages, Cotswolds, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "TAXI"
+        ],
+        "nearest_transit": "Moreton-in-Marsh railway station; local tour/taxi",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Friend recommended this rural day trip. Earlier six-night planning cut the Cotswolds; kept as an excluded alternative, not an active stop.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Cotswolds%20villages%2C%20Cotswolds%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Cotswolds villages, Cotswolds, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
+      ]
+    },
+    {
+      "id": "park-row-former-batman-restaurant",
+      "name": "Park Row — former Batman dining experience",
+      "category": "dining experience",
+      "region": "London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "excluded",
+      "planning_status": "excluded",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Park Row — former Batman dining experience, London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate station/walk estimates; validate with live routing before travel."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Confirm accessibility, hours and 2027 availability before travel.",
+      "description": "Likely the Batman cave restaurant your friend recalled. Original Soho venue closed in April 2024; no current replacement verified. Not a bookable trip stop.",
+      "official_or_reference_url": "https://www.thecaterer.com/news/park-row-dc-closure",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Park%20Row%20%E2%80%94%20former%20Batman%20dining%20experience%2C%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Park Row — former Batman dining experience, London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "friend_recommendation"
       ]
     }
   ]
