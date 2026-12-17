@@ -7,3 +7,7 @@
 **Transit:** `near_transit=YES` means an estimated <=20-minute walk from a named station/stop. A rail-to-bus shuttle interchange does not count as walking distance. All times are estimates; no live route calculations were made.
 
 **Scope:** Ireland alternatives are included for completeness but marked `trip_scope=ireland`, `planning_status=excluded`.
+
+## December 17, 2026 update
+
+The earlier anniversary discussion, 14 Google Maps saved places and 19 friend-recommended records (including existing matches) are recorded through optional `source_tags`. The original 93 IDs are retained. In-total 138 records: 119 England, 17 Ireland/Northern Ireland and 2 Scotland alternatives. Prior six-night preference is noted without changing the live ten-day planner/import format. Some entries are excluded (original Park Row restaurant closed; Cotswolds previously cut; Scotland and Ireland alternatives). New image entries use search links only. All new map pins and transit walk times are estimates; 2027 schedules are provisional. See per-place references and source notes.
