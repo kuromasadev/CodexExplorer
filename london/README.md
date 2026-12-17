@@ -1,7 +1,7 @@
 # London, together
 
 A map-based ten-day England anniversary planner in `CodexExplorer/london`.
-The original 93-entry attraction directory is preserved in `public/data/attractions.json`.
+The original 93 attraction IDs are preserved in `public/data/attractions.json`, expanded to 138 records (including all 14 saved Maps places and friend recommendations).
 
 ## Run
 
@@ -60,3 +60,7 @@ npm test
 ```
 
 Tests cover directory filters/exclusions, drag order and cross-day moves, missing-coordinate totals, itinerary import validation, London time zones, and mocked Google routing, including partial failures, date limits and sequential departures. Real Google routing requires a configured key and billing; mocked checks do not verify account access or live timetables.
+
+## Lodging comparison
+
+Use **Where to stay** to compare seven London hotel areas. Select geographic clusters manually or use the scheduled first/last stop of each nonempty day. Oxford/Windsor, Watford and York visits are represented by their London departure gateways. The tool uses explicit illustrative one-way minutes, not a transit routing API, and only compares local hotel access, not onward trains, fares, hotel prices, intra-day travel or accommodation moves. Skip unsupported/missing locations rather than inventing routes. The saved itinerary and ten-day canvas are unchanged.
