@@ -2,6 +2,7 @@ export const MODES = ['WALK', 'DRIVE', 'TRANSIT'];
 export const MODE_LABELS = { WALK: 'Walk', DRIVE: 'Uber / drive', TRANSIT: 'Transit' };
 export function geography(a) {
   if (a.trip_scope === 'ireland') return 'Ireland';
+  if (a.trip_scope === 'scotland') return 'Scotland';
   if (/oxford|chinnor|cholsey/i.test(a.region)) return 'Oxford & Oxfordshire';
   if (/windsor|ascot/i.test(a.region)) return 'Windsor & Ascot';
   if (/london/i.test(a.region)) return 'London';
@@ -66,8 +67,9 @@ export function formatTime(seconds) {
 }
 export function matches(a, filters, state) {
   const edit = state.edits[a.id] || {};
-  if ((a.planning_status === 'excluded' || a.priority === 'excluded' || a.trip_scope === 'ireland') && !filters.excluded) return false;
+  if ((a.planning_status === 'excluded' || a.priority === 'excluded' || a.trip_scope === 'ireland' || a.trip_scope === 'scotland') && !filters.excluded) return false;
   if (filters.search && !`${a.name} ${a.category} ${a.region} ${a.description} ${a.access.nearest_transit}`.toLowerCase().includes(filters.search.toLowerCase())) return false;
+  if (filters.source && !(a.source_tags || []).includes(filters.source)) return false;
   if (filters.priority && (edit.priority || a.priority) !== filters.priority) return false;
   if (filters.time && a.best_time !== filters.time) return false;
   if (filters.reservation === 'YES' && a.reservation_needed !== 'YES') return false;
