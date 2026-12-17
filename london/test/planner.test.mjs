@@ -1,20 +1,23 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { areaFor, itineraryLegs, compareBases } from '../public/lodging.js';
 import { initialState, dayDate, moveStop, matches, estimates, validateState, geography } from '../public/core.js';
 const data = JSON.parse(await readFile(new URL('../public/data/attractions.json', import.meta.url)));
 const lookup = new Map(data.attractions.map(a => [a.id, a]));
 const ids = new Set(lookup.keys());
 
 test('source is preserved, exclusions respected, ten days include departure', () => {
-  assert.equal(data.attractions.length, 93);
+  assert.equal(data.attractions.length, data.summary.total_entries);
+  assert(data.attractions.length >= 93);
+  assert.equal(ids.size, data.attractions.length);
   const state = initialState(data);
   assert.equal(state.days.length, 10);
   assert.equal(dayDate(state.start, 9), '2027-10-18');
   const shown = data.attractions.filter(a => matches(a, {}, state));
   assert(shown.every(a => a.planning_status !== 'excluded'));
   assert(shown.every(a => a.trip_scope !== 'ireland'));
-  assert.equal(data.attractions.filter(a => matches(a, { excluded: true }, state)).length, 93);
+  assert.equal(data.attractions.filter(a => matches(a, { excluded: true }, state)).length, data.attractions.length);
 });
 
 test('combined filters use actual source and manual booking / priority', () => {
@@ -75,4 +78,23 @@ test('imports round-trip user edits and reject corrupt, duplicate or unknown sto
   const duration = structuredClone(state); duration.days[3].stops[0].minutes = -10;
   assert.throws(() => validateState(duration, ids), /duration/);
   assert.throws(() => validateState({ ...state, days: [] }, ids), /ten days/);
+});
+
+
+test('all saved Google Maps places are present and deduplicated', () => {
+  const saved = data.attractions.filter(a => (a.source_tags || []).includes('google_maps'));
+  assert.equal(saved.length, 14);assert.equal(new Set(saved.map(a=>a.id)).size,14);
+  assert(matches(lookup.get('leadenhall-market'), {source:'google_maps'}, initialState(data)));
+  assert.equal(data.summary.google_maps_entries,14);
+});
+test('lodging areas rank by selected local legs and rail gateways', () => {
+  const state=initialState(data);
+  moveStop(state,'warner-bros-studio-tour-london',1);
+  moveStop(state,'oxford-bodleian-library',2);
+  assert.deepEqual(itineraryLegs(state,lookup).legs,['euston','euston','paddington','paddington']);
+  assert.equal(areaFor(lookup.get('north-yorkshire-moors-railway')),'kingsrail');
+  assert.equal(areaFor(lookup.get('heathrow-airport')),null);
+  const ranked=compareBases(['westend','north','royal','spurs','euston','paddington','kingsrail'].flatMap(x=>[x,x]));
+  assert.equal(ranked[0].id,'kingscross');assert(ranked.every((x,i)=>i===0||x.total>=ranked[i-1].total));
+  assert.deepEqual(compareBases([]),[]);
 });
