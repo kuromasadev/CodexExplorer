@@ -52,8 +52,8 @@ def import_csv(path, old):
   status=statusmap.get(norm(val('Read Status','Status')),'unspecified')
   try:rating=float(val('Star Rating','Rating'));rating=rating if 0<=rating<=5 else None
   except ValueError:rating=None
-  dates=re.findall(r'\d{4}[-/]\d{1,2}[-/]\d{1,2}',val('Dates Read','Last Date Read','Date Read','Last Read'))
-  dates=sorted(set(datetime.date(*map(int,re.split('[-/]',d))).isoformat() for d in dates))
+  dates=re.findall(r'\d{4}[-/]\d{1,2}(?:[-/]\d{1,2})?',val('Dates Read','Last Date Read','Date Read','Last Read'))
+  dates=sorted(set('-'.join(str(int(v)).zfill(4 if i==0 else 2) for i,v in enumerate(re.split('[-/]',d))) for d in dates))
   b={'id':prev.get('id') or 'sg-'+__import__('hashlib').sha256(('|'.join(key)).encode()).hexdigest()[:15], 'title':title,'author':author,'status':status,'owned':norm(val('Owned?','Owned')) in ('yes','true','1'), 'rating':rating, 'added':val('Date Added','Added'), 'last':dates[-1] if dates else '', 'readDates':dates,'moods':val('Moods'),'pace':val('Pace'),'format':val('Format'),'isbn':rawisbn,'editions':1,'genre':prev.get('genre','Unclassified'),'reason':'','source':'StoryGraph export'}
   if key in output:
    existing=output[key]; existing['editions']+=1; existing['owned']|=b['owned']; existing['readDates']=sorted(set(existing['readDates']+b['readDates'])); existing['last']=max(existing['last'],b['last'])
