@@ -357,5 +357,240 @@
     ],
     "setting": "A science-fiction universe of corporate-controlled space exploration and autonomous artificial beings.",
     "url": "https://openlibrary.org/works/OL17914663W"
+  },
+  {
+    "name": "Dragon Scales",
+    "universe": "Dragon Scales",
+    "author": "L.R. Lam",
+    "titles": [
+      "Dragonfall"
+    ],
+    "themes": [
+      "Magic",
+      "Gods",
+      "Romance",
+      "Rebellion"
+    ],
+    "setting": "Dragons return to a mortal realm that once banished them.",
+    "url": "https://www.penguinrandomhouse.com/series/FKJ/dragon-scales/"
+  },
+  {
+    "name": "The Bridge Kingdom",
+    "universe": "The Bridge Kingdom",
+    "author": "Danielle L. Jensen",
+    "titles": [
+      "The Bridge Kingdom"
+    ],
+    "themes": [
+      "Political intrigue",
+      "Romance",
+      "Strategy"
+    ],
+    "setting": "A fantasy kingdom whose strategic bridge becomes central to diplomacy and conflict.",
+    "url": "https://www.penguinrandomhouse.com/books/773273/the-bridge-kingdom-deluxe-edition-by-danielle-l-jensen/9781733090308/"
+  },
+  {
+    "name": "Between Earth and Sky",
+    "universe": "Between Earth and Sky",
+    "author": "Rebecca Roanhorse",
+    "titles": [
+      "Black Sun"
+    ],
+    "themes": [
+      "Faith",
+      "Political intrigue",
+      "Magic",
+      "Prophecy"
+    ],
+    "setting": "An epic fantasy setting influenced by pre-Columbian American civilizations.",
+    "url": "https://www.simonandschuster.com/books/Black-Sun/Rebecca-Roanhorse/Between-Earth-and-Sky/9781534437685"
+  },
+  {
+    "name": "Imperial Radch",
+    "universe": "Imperial Radch",
+    "author": "Ann Leckie",
+    "titles": [
+      "Ancillary Justice"
+    ],
+    "themes": [
+      "Artificial intelligence",
+      "Identity",
+      "Space opera",
+      "Power and hierarchy"
+    ],
+    "setting": "A space empire whose ships employ complex artificial intelligence.",
+    "url": "https://shop.hachettebookgroup.com/products/ancillary-justice-1"
+  },
+  {
+    "name": "The Graven",
+    "universe": "The Graven",
+    "author": "Essa Hansen",
+    "titles": [
+      "Nophek Gloss"
+    ],
+    "themes": [
+      "Alien civilizations",
+      "Survival",
+      "Exploration",
+      "Time & parallel worlds"
+    ],
+    "setting": "A multiverse of bubble worlds and unusual life forms.",
+    "url": "https://essahansen.com/books/nophek-gloss/"
+  },
+  {
+    "name": "The Themis Files",
+    "universe": "The Themis Files",
+    "author": "Sylvain Neuvel",
+    "titles": [
+      "Sleeping Giants"
+    ],
+    "themes": [
+      "Technology",
+      "Mystery",
+      "Alien civilizations",
+      "Exploration"
+    ],
+    "setting": "The discovery of ancient machine parts draws a scientific team into a larger mystery.",
+    "url": "https://www.penguinrandomhouse.com/series/TF2/the-themis-files/"
+  },
+  {
+    "name": "Burningblade & Silvereye",
+    "universe": "Burningblade & Silvereye",
+    "author": "Django Wexler",
+    "titles": [
+      "Ashes of the Sun"
+    ],
+    "themes": [
+      "Magic",
+      "Rebellion",
+      "Political intrigue",
+      "Technology"
+    ],
+    "setting": "An empire built in the aftermath of a devastating magical conflict.",
+    "url": "https://www.hachettebookgroup.com/series/django-wexler/burningblade-silvereye/"
+  },
+  {
+    "name": "The Ashen",
+    "universe": "The Ashen",
+    "author": "Demi Winters",
+    "titles": [
+      "The Road of Bones"
+    ],
+    "themes": [
+      "Romance",
+      "Survival",
+      "Political intrigue"
+    ],
+    "setting": "A Viking-inspired fantasy setting of mercenary bands and hidden dangers.",
+    "url": "https://demiwinters.com/the-road-of-bones/"
+  },
+  {
+    "name": "The Crimson Moth",
+    "universe": "The Crimson Moth",
+    "author": "Kristen Ciccarelli",
+    "titles": [
+      "Heartless Hunter"
+    ],
+    "themes": [
+      "Magic",
+      "Romance",
+      "Rebellion",
+      "Political intrigue"
+    ],
+    "setting": "A fantasy society shaped by conflict between witches and those who hunt them.",
+    "url": "https://us.macmillan.com/series/thecrimsonmoth"
+  },
+  {
+    "name": "The Paper Magician",
+    "universe": "The Paper Magician",
+    "author": "Charlie N. Holmberg",
+    "titles": [
+      "The Paper Magician"
+    ],
+    "themes": [
+      "Magic",
+      "Academia",
+      "Romance"
+    ],
+    "setting": "A fantasy world in which magicians work through specific materials.",
+    "url": "https://www.charlienholmberg.com/faqs"
+  },
+  {
+    "name": "Broken Earth",
+    "universe": "The Stillness",
+    "author": "N.K. Jemisin",
+    "titles": [
+      "The Fifth Season"
+    ],
+    "themes": [
+      "Ecology",
+      "Survival",
+      "Power and hierarchy",
+      "Magic"
+    ],
+    "setting": "The Stillness, a continent shaped by recurring geological catastrophes.",
+    "url": "https://www.hachettebookgroup.com/articles/n-k-jemisin-broken-earth-trilogy-books-in-order/"
+  },
+  {
+    "name": "Shadow of the Leviathan",
+    "universe": "Shadow of the Leviathan",
+    "author": "Robert Jackson Bennett",
+    "titles": [
+      "The Tainted Cup"
+    ],
+    "themes": [
+      "Mystery",
+      "Political intrigue",
+      "Ecology"
+    ],
+    "setting": "An empire where powerful leviathans and biological magic shape society.",
+    "url": "https://mphonline.com/products/the-tainted-cup-shadow-of-the-leviathan-1"
+  },
+  {
+    "name": "Monk and Robot",
+    "universe": "Monk and Robot",
+    "author": "Becky Chambers",
+    "titles": [
+      "A Psalm for the Wild-Built"
+    ],
+    "themes": [
+      "Cozy fantasy",
+      "Artificial intelligence",
+      "Nature",
+      "Identity"
+    ],
+    "setting": "A far-future society in which humans and self-aware robots coexist.",
+    "url": "https://openlibrary.org/works/OL22561871W"
+  },
+  {
+    "name": "Tomes & Tea",
+    "universe": "Tomes & Tea",
+    "author": "Rebecca Thorne",
+    "titles": [
+      "Can't Spell Treason Without Tea"
+    ],
+    "themes": [
+      "Cozy fantasy",
+      "Magic",
+      "Romance",
+      "Community"
+    ],
+    "setting": "A fantasy setting centered on books, tea and building a life together.",
+    "url": "https://openlibrary.org/works/OL28852218W"
+  },
+  {
+    "name": "Zodiac Academy",
+    "universe": "Zodiac Academy",
+    "author": "Susanne Valenti, Caroline Peckham",
+    "titles": [
+      "The Awakening"
+    ],
+    "themes": [
+      "Magic",
+      "Academia",
+      "Power and hierarchy"
+    ],
+    "setting": "A magical academy in a world organized around zodiac-related abilities.",
+    "url": "https://openlibrary.org/works/OL24633401W"
   }
 ]

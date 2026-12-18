@@ -12,7 +12,7 @@ This directory is the GitHub Pages project. No build step or API key is needed t
 
 ## Data model
 
-- `catalog.json`: source snapshot (128 StoryGraph-derived records, 12 separate editorial discoveries at v2 launch). The original raw export was not available in this repository; this baseline was reconstructed from the original website's embedded normalized StoryGraph data. The original website IDs are preserved.
+- `catalog.json`: source snapshot (128 StoryGraph-derived records, 12 separate editorial discoveries at v2 launch). The original raw export was not available in this repository; this baseline was reconstructed from the original website's embedded normalized StoryGraph data. The original website IDs are preserved. Catalog counts include existing edition/title variants (e.g. Tempest Runner), so they are record counts rather than guaranteed unique literary works.
 - `metadata.json`: linked, cached Open Library works, editions, public author facts, subject tags, first-publication dates, cover URLs, page counts, work median pages, community rating/vote counts, and supplemental publisher/library links. Public metadata is independently sourced; community ratings are distinct from your rating. Some bibliographic fields are incomplete, noisy, or edition dependent. Author keys may include collaborators; profiles are shown for the export's listed author(s).
 - `supplemental.json`: explicit supplemental bibliographic evidence, keyed by stable book ID. Title-only match with missing author is labeled likely, not verified.
 - `universes.json`: sourced editorial world/series associations. Tracked progress is not full canonical series progress. Theme bridges are interpretive, not objectively exhaustive.
