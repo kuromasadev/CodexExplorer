@@ -3,7 +3,7 @@
 Usage: python enrich.py [--csv export.csv] [--force]
 Does not upload files, send reading history, ratings, notes or timestamps to providers.
 """
-import argparse, csv, json, re, time, unicodedata, urllib.request, urllib.parse, pathlib, concurrent.futures, threading, datetime, sys
+import argparse, csv, json, re, time, unicodedata, urllib.request, urllib.parse, pathlib, concurrent.futures, threading, datetime, sys, hashlib
 HERE=pathlib.Path(__file__).resolve().parent
 DB=HERE/'catalog.json'; OUT=HERE/'metadata.json'
 FIELDS='key,title,author_name,author_key,subject,subject_people,subject_places,subject_times,first_publish_year,cover_i,edition_count,number_of_pages_median,ratings_average,ratings_count,isbn,language,publisher'
@@ -106,6 +106,13 @@ def import_csv(path, old):
  catalog=list(output.values())+[b for b in old if b['source']!='StoryGraph export' and (norm(b['title']),norm(b['author'])) not in output]
  if len({x['id'] for x in catalog})!=len(catalog):raise ValueError('Duplicate stable IDs; review edition matches before publishing')
  DB.write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+ # Quarter-specific resource URLs avoid stale client/CDN script and data combinations.
+ index=HERE/'index.html'
+ if index.exists():
+  version=datetime.date.today().strftime('%Y%m%d')+'-'+hashlib.sha256(DB.read_bytes()).hexdigest()[:10]
+  page=index.read_text(encoding='utf-8')
+  page=re.sub(r'src="app\.js(?:\?v=[^"]*)?"',f'src="app.js?v={version}"',page)
+  index.write_text(page,encoding='utf-8')
  print('Imported',len(rows),'edition rows into',len(output),'title/author records; retained',len(catalog)-len(output),'editorial suggestions')
  return catalog
 def txt(v):
