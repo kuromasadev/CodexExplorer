@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Refresh public-only bibliography from Open Library. Run from this folder or anywhere.
+Usage: python enrich.py [--csv export.csv] [--force]
+Does not upload files, send reading history, ratings, notes or timestamps to providers.
+"""
+import argparse, csv, json, re, time, unicodedata, urllib.request, urllib.parse, pathlib, concurrent.futures, threading, datetime, sys
+HERE=pathlib.Path(__file__).resolve().parent
+DB=HERE/'catalog.json'; OUT=HERE/'metadata.json'
+FIELDS='key,title,author_name,author_key,subject,subject_people,subject_places,subject_times,first_publish_year,cover_i,edition_count,number_of_pages_median,ratings_average,ratings_count,isbn,language,publisher'
+def norm(s):return ''.join(c for c in unicodedata.normalize('NFKD',str(s or '').replace('&',' and ')).lower() if c.isalnum() and not unicodedata.combining(c))
+def tokens(s):return set(re.findall(r'\w+',unicodedata.normalize('NFKD',str(s)).lower()))
+def isbn(s):
+ s=re.sub(r'[^0-9X]','',str(s or '').upper())
+ if re.fullmatch(r'97[89]\d{10}',s) and sum(int(v)*(1 if i%2==0 else 3) for i,v in enumerate(s))%10==0:return s
+ if re.fullmatch(r'\d{9}[0-9X]',s) and sum((10-i)*(10 if v=='X' else int(v)) for i,v in enumerate(s))%11==0:return s
+ return ''
+def match(book,title,authors):
+ t=norm(book['title']); other=norm(title); a=norm(book['author'])
+ if not (t==other or (min(len(t),len(other))>=8 and (t in other or other in t))):return False
+ return any(norm(x) and (norm(x) in a or a in norm(x)) for x in authors) or any({t for t in tokens(book['author']) if len(t)>2} & {t for t in tokens(x) if len(t)>2} for x in authors)
+lock=threading.Lock(); last=0.
+def get(path,params=None):
+ global last
+ url='https://openlibrary.org'+path+('?' + urllib.parse.urlencode(params) if params else '')
+ with lock:
+  wait=max(0, last+0.45-time.monotonic());time.sleep(wait);last=time.monotonic()
+ try:
+  req=urllib.request.Request(url,headers={'User-Agent':'AlbertoLibraryCatalog/2.0 (personal bibliographic refresh)','Accept':'application/json'})
+  with urllib.request.urlopen(req,timeout=16) as r:return json.load(r)
+ except Exception as e:print('request failed',path,str(e)[:130],file=sys.stderr);return {}
+def parallel(fn, items):
+ with concurrent.futures.ThreadPoolExecutor(max_workers=5) as executor:return list(executor.map(fn,items))
+def chunks(items,n):return [items[i:i+n] for i in range(0,len(items),n)]
+def ds(value):
+ if isinstance(value,list):return value
+ return []
+def import_csv(path, old):
+ with open(path,encoding='utf-8-sig',newline='') as f: rows=list(csv.DictReader(f))
+ if not rows or not any(norm(k)=='title' for k in rows[0]):raise ValueError('Expected StoryGraph export with Title header')
+ map_id={ (norm(x['title']),norm(x['author'])):x for x in old if x['source']=='StoryGraph export'}
+ by_isbn={isbn(x['isbn']):x for x in old if isbn(x['isbn']) and x['source']=='StoryGraph export'}
+ output={}
+ statusmap={'read':'read','currentlyreading':'currently-reading','toread':'to-read','didnotfinish':'did-not-finish','dnf':'did-not-finish'}
+ for i,row in enumerate(rows):
+  r={norm(k):v for k,v in row.items() if k}
+  def val(*names):
+   return next((str(r.get(norm(n),'')).strip() for n in names if r.get(norm(n))), '')
+  title=val('Title'); author=val('Authors','Author') or 'Author not recorded'
+  if not title:continue
+  rawisbn=val('ISBN/UID','ISBN','ISBN13','ISBN-13'); key=(norm(title),norm(author))
+  candidate=by_isbn.get(isbn(rawisbn));prev=(candidate if candidate and match(candidate,title,[author]) else None) or map_id.get(key) or {}
+  status=statusmap.get(norm(val('Read Status','Status')),'unspecified')
+  try:rating=float(val('Star Rating','Rating'));rating=rating if 0<=rating<=5 else None
+  except ValueError:rating=None
+  dates=re.findall(r'\d{4}[-/]\d{1,2}[-/]\d{1,2}',val('Dates Read','Last Date Read','Date Read','Last Read'))
+  dates=sorted(set(datetime.date(*map(int,re.split('[-/]',d))).isoformat() for d in dates))
+  b={'id':prev.get('id') or 'sg-'+__import__('hashlib').sha256(('|'.join(key)).encode()).hexdigest()[:15], 'title':title,'author':author,'status':status,'owned':norm(val('Owned?','Owned')) in ('yes','true','1'), 'rating':rating, 'added':val('Date Added','Added'), 'last':dates[-1] if dates else '', 'readDates':dates,'moods':val('Moods'),'pace':val('Pace'),'format':val('Format'),'isbn':rawisbn,'editions':1,'genre':prev.get('genre','Unclassified'),'reason':'','source':'StoryGraph export'}
+  if key in output:
+   existing=output[key]; existing['editions']+=1; existing['owned']|=b['owned']; existing['readDates']=sorted(set(existing['readDates']+b['readDates'])); existing['last']=max(existing['last'],b['last'])
+   if status=='read' and existing['status']!='read':b.update(editions=existing['editions'],owned=existing['owned'],readDates=existing['readDates'],last=existing['last']);output[key]=b
+   elif existing['rating'] is None:existing['rating']=rating
+  else:output[key]=b
+ catalog=list(output.values())+[b for b in old if b['source']!='StoryGraph export' and (norm(b['title']),norm(b['author'])) not in output]
+ DB.write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+ print('Imported',len(output),'works; retained',len(catalog)-len(output),'editorial suggestions')
+ return catalog
+def txt(v):
+ return v.get('value','') if isinstance(v,dict) else v if isinstance(v,str) else ''
+def enrich(catalog,force=False):
+ previous=json.loads(OUT.read_text()) if OUT.exists() else {}
+ supplemental=json.loads((HERE/'supplemental.json').read_text()) if (HERE/'supplemental.json').exists() else {}
+ meta={} if force else previous.get('books',{}); authors={} if force else previous.get('authors',{})
+ active=[b for b in catalog if force or b['id'] not in meta or not meta[b['id']].get('work')]
+ numbers=list(dict.fromkeys(isbn(b['isbn']) for b in active if isbn(b['isbn'])))
+ print('Looking up',len(active),'titles,',len(numbers),'valid ISBNs',flush=True)
+ def works_batch(group):
+  d=get('/search.json',{'q':' OR '.join('isbn:'+x for x in group),'fields':FIELDS,'limit':min(100,len(group)*4)})
+  return ds(d.get('docs'))
+ works=[w for group in parallel(works_batch,chunks(numbers,9)) for w in group]
+ def editions_batch(group):
+  return get('/api/books',{'bibkeys':','.join('ISBN:'+x for x in group),'jscmd':'data','format':'json'})
+ editions={k:v for group in parallel(editions_batch,chunks(numbers,9)) for k,v in group.items()}
+ def lookup(b):
+  n=isbn(b['isbn']); exact=next((w for w in works if n and n in ds(w.get('isbn')) and match(b,w.get('title',''),ds(w.get('author_name')))),None)
+  e=editions.get('ISBN:'+n,{}) if n else {}; e=e if match(b,e.get('title',''),[a.get('name','') for a in ds(e.get('authors'))]) else {}
+  w=exact; method='ISBN'
+  if not w:
+   title=b['title'].split(':')[0].strip(); author=b['author'].split(', ')[0]
+   if author!='Author not recorded':
+    out=get('/search.json',{'title':title,'author':author,'limit':6,'fields':FIELDS})
+    w=next((x for x in ds(out.get('docs')) if match(b,x.get('title',''),ds(x.get('author_name')))),None);method='Title + author'
+  w=w or {}
+  def items(name,editionname=None):
+   return list(dict.fromkeys(ds(w.get(name))+[x.get('name') for x in ds(e.get(editionname or name)) if x.get('name')]))[:60]
+  m={'match':method if w else ('ISBN edition' if e else 'Unmatched'),'work':w.get('key'),'edition':e.get('key'),'editionDate':e.get('publish_date'),'firstPublished':w.get('first_publish_year'),'editionPages':e.get('number_of_pages'),'workMedianPages':w.get('number_of_pages_median'),'publisher': [x['name'] for x in ds(e.get('publishers')) if x.get('name')] or ds(w.get('publisher'))[:6],'languages':ds(w.get('language'))[:12], 'subjects':items('subject','subjects'),'people':items('subject_people'),'places':items('subject_places'),'times':items('subject_times'),'cover':e.get('cover',{}).get('large') or ('https://covers.openlibrary.org/b/id/'+str(w['cover_i'])+'-L.jpg' if w.get('cover_i') else ''),'editionCount':w.get('edition_count'),'communityRating':w.get('ratings_average'),'communityVotes':w.get('ratings_count'),'authorKeys':ds(w.get('author_key')),'authorNames':ds(w.get('author_name')),'identifiers':e.get('identifiers',{}),'checked':datetime.date.today().isoformat()}
+  print(b['id'],m['match'],b['title'][:55],flush=True)
+  return b['id'],m
+ for key,value in parallel(lookup,active):
+  if value.get('work') or value.get('edition') or key not in meta:meta[key]=value
+ # checkpoint book records before author requests
+ def save():
+  for key,value in supplemental.items():
+   if key in meta and not (meta[key].get('work') or meta[key].get('edition')):meta[key].update(value)
+  OUT.write_text(json.dumps({'schema':2,'source':'Open Library','updated':datetime.date.today().isoformat(),'books':meta,'authors':authors},ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+ save()
+ keys=list(dict.fromkeys(k for b in catalog for k in meta.get(b['id'],{}).get('authorKeys',[]) if k not in authors))
+ print('Looking up',len(keys),'author profiles',flush=True)
+ def author(k):
+  obj=get('/authors/'+k+'.json')
+  if not obj.get('name'):return k,None
+  return k,{'name':obj.get('name'),'birth':obj.get('birth_date'),'death':obj.get('death_date'),'links':[{'title':l.get('title'),'url':l.get('url')} for l in ds(obj.get('links'))][:6],'photo':next((p for p in ds(obj.get('photos')) if isinstance(p,int) and p>0),None)}
+ for k,value in parallel(author,keys):
+  if value:authors[k]=value
+ save()
+ print('Done:',sum(bool(m.get('work') or m.get('edition')) for m in meta.values()),'matches,',len(authors),'authors',flush=True)
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('--csv');p.add_argument('--force',action='store_true');args=p.parse_args()
+ catalog=json.loads(DB.read_text())
+ if args.csv:catalog=import_csv(args.csv,catalog)
+ enrich(catalog,args.force)

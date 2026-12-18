@@ -1,0 +1,361 @@
+[
+  {
+    "name": "Dungeon Crawler Carl",
+    "universe": "Dungeon Crawler Carl",
+    "author": "Matt Dinniman",
+    "titles": [
+      "Dungeon Crawler Carl",
+      "Carl's Doomsday Scenario",
+      "The Dungeon Anarchist's Cookbook",
+      "The Gate of the Feral Gods",
+      "The Butcher's Masquerade",
+      "The Eye of the Bedlam Bride",
+      "This Inevitable Ruin"
+    ],
+    "themes": [
+      "Survival",
+      "Alien civilizations",
+      "Game systems",
+      "Artificial intelligence",
+      "Rebellion"
+    ],
+    "setting": "An intergalactic game-show dungeon built out of the ruins of Earth.",
+    "url": "https://www.penguinrandomhouse.com/series/43C/dungeon-crawler-carl/"
+  },
+  {
+    "name": "The Dresden Files",
+    "universe": "The Dresden Files",
+    "author": "Jim Butcher",
+    "titles": [
+      "Storm Front",
+      "Fool Moon",
+      "Grave Peril",
+      "Summer Knight",
+      "Death Masks",
+      "Blood Rites"
+    ],
+    "themes": [
+      "Magic",
+      "Detective fiction",
+      "Supernatural beings",
+      "Urban fantasy"
+    ],
+    "setting": "Modern Chicago, where a private investigator uses magic to solve supernatural cases.",
+    "url": "https://www.jim-butcher.com/books/dresden"
+  },
+  {
+    "name": "Throne of Glass",
+    "universe": "Erilea",
+    "author": "Sarah J. Maas",
+    "titles": [
+      "Throne of Glass",
+      "Crown of Midnight",
+      "Heir of Fire",
+      "Queen of Shadows",
+      "Empire of Storms"
+    ],
+    "themes": [
+      "Magic",
+      "Political intrigue",
+      "Rebellion",
+      "Assassins"
+    ],
+    "setting": "Erilea, a continent of kingdoms, forgotten magic and political upheaval.",
+    "url": "https://sarahjmaas.com/throne-of-glass-series/"
+  },
+  {
+    "name": "Shades of Magic",
+    "universe": "Parallel Londons",
+    "author": "V.E. Schwab",
+    "titles": [
+      "A Darker Shade of Magic",
+      "A Gathering of Shadows",
+      "A Conjuring of Light",
+      "The Fragile Threads of Power"
+    ],
+    "themes": [
+      "Magic",
+      "Parallel worlds",
+      "Political intrigue",
+      "Adventure"
+    ],
+    "setting": "Multiple Londons connected by rare forms of magic; includes the later Threads of Power story.",
+    "url": "https://www.veschwab.com/start-here"
+  },
+  {
+    "name": "The High Republic",
+    "universe": "Star Wars",
+    "titles": [
+      "Light of the Jedi",
+      "The Rising Storm",
+      "Star Wars: Tempest Runner",
+      "Tempest Runner",
+      "The Fallen Star",
+      "The Eye of Darkness"
+    ],
+    "themes": [
+      "Space opera",
+      "Political intrigue",
+      "Jedi",
+      "Exploration"
+    ],
+    "setting": "The Republic and Jedi Order in an earlier era of the Star Wars galaxy.",
+    "url": "https://www.starwars.com/news/star-wars-the-high-republic-phase-3-launch"
+  },
+  {
+    "name": "Thrawn Ascendancy",
+    "universe": "Star Wars",
+    "author": "Timothy Zahn",
+    "titles": [
+      "Chaos Rising",
+      "Greater Good",
+      "Lesser Evil"
+    ],
+    "themes": [
+      "Space opera",
+      "Political intrigue",
+      "Strategy",
+      "Alien civilizations"
+    ],
+    "setting": "Thrawn and the Chiss Ascendancy in the Unknown Regions.",
+    "url": "https://www.penguinrandomhouse.com/books/622990/star-wars-thrawn-ascendancy-book-i-chaos-rising-by-timothy-zahn/"
+  },
+  {
+    "name": "Hierarchy",
+    "universe": "Hierarchy",
+    "author": "James Islington",
+    "titles": [
+      "The Will of the Many",
+      "The Strength of the Few"
+    ],
+    "themes": [
+      "Political intrigue",
+      "Power and hierarchy",
+      "Academia",
+      "Rebellion"
+    ],
+    "setting": "The Catenan Republic, where an elite academy exists within a system of political and magical power.",
+    "url": "https://www.simonandschuster.com/books/The-Will-of-the-Many/James-Islington/Hierarchy/9781982141189"
+  },
+  {
+    "name": "The Wheel of Time",
+    "universe": "The Wheel of Time",
+    "author": "Robert Jordan",
+    "titles": [
+      "The Eye of the World",
+      "A Crown of Swords",
+      "The Path of Daggers"
+    ],
+    "themes": [
+      "Magic",
+      "Epic fantasy",
+      "Prophecy",
+      "Political intrigue"
+    ],
+    "setting": "An epic setting shaped by cyclical ages, prophecy and the One Power.",
+    "url": "https://us.macmillan.com/books/9780765336477/thepathofdaggers/"
+  },
+  {
+    "name": "The Ending Fire",
+    "universe": "The Ending Fire",
+    "author": "Saara El-Arifi",
+    "titles": [
+      "The Final Strife",
+      "The Battle Drum"
+    ],
+    "themes": [
+      "Rebellion",
+      "Power and hierarchy",
+      "Magic",
+      "Political intrigue"
+    ],
+    "setting": "An empire in which blood color determines social class.",
+    "url": "https://saaraelarifi.com/books"
+  },
+  {
+    "name": "Fallen Gods",
+    "universe": "Fallen Gods",
+    "author": "Hannah Kaner",
+    "titles": [
+      "Godkiller"
+    ],
+    "themes": [
+      "Gods",
+      "Faith",
+      "Magic",
+      "Adventure"
+    ],
+    "setting": "A world where gods exist alongside mortals and godkillers hunt them.",
+    "url": "https://books.google.com/books/about/Godkiller_The_Fallen_Gods_Trilogy_Book_1.html?id=rx12EAAAQBAJ"
+  },
+  {
+    "name": "Southern Reach",
+    "universe": "Area X",
+    "author": "Jeff VanderMeer",
+    "titles": [
+      "Annihilation",
+      "Authority"
+    ],
+    "themes": [
+      "Ecology",
+      "Identity",
+      "Mystery",
+      "Exploration"
+    ],
+    "setting": "Area X, an isolated landscape that resists scientific understanding.",
+    "url": "https://us.macmillan.com/books/9781250824042/annihilation/"
+  },
+  {
+    "name": "Galactic Empire",
+    "universe": "Foundation / Galactic Empire",
+    "author": "Isaac Asimov",
+    "titles": [
+      "The Currents of Space",
+      "Pebble in the Sky"
+    ],
+    "themes": [
+      "Space opera",
+      "Power and hierarchy",
+      "Political intrigue",
+      "Technology"
+    ],
+    "setting": "The future galactic civilization that precedes the Foundation series.",
+    "url": "https://www.penguinrandomhouse.com/books/5733/pebble-in-the-sky-by-isaac-asimov/9780593160046/"
+  },
+  {
+    "name": "Dark Lord Davi",
+    "universe": "Dark Lord Davi",
+    "author": "Django Wexler",
+    "titles": [
+      "How to Become the Dark Lord and Die Trying",
+      "Everybody Wants to Rule the World Except Me"
+    ],
+    "themes": [
+      "Time loops",
+      "Game systems",
+      "Magic",
+      "Power and hierarchy"
+    ],
+    "setting": "A fantasy realm in which Davi is trapped in a repeating cycle.",
+    "url": "https://www.hachettebookgroup.com/titles/django-wexler/everybody-wants-to-rule-the-world-except-me/9780316392402/"
+  },
+  {
+    "name": "The Spellshop",
+    "universe": "The Spellshop",
+    "author": "Sarah Beth Durst",
+    "titles": [
+      "The Spellshop",
+      "The Enchanted Greenhouse"
+    ],
+    "themes": [
+      "Cozy fantasy",
+      "Magic",
+      "Community",
+      "Nature"
+    ],
+    "setting": "A fantasy archipelago of magic, plants and island communities.",
+    "url": "https://www.sarahbethdurst.com/EnchantedGreenhouse.htm"
+  },
+  {
+    "name": "Time of Iron",
+    "universe": "Time of Iron",
+    "author": "Sarah Rees Brennan",
+    "titles": [
+      "Long Live Evil",
+      "All Hail Chaos"
+    ],
+    "themes": [
+      "Political intrigue",
+      "Magic",
+      "Identity",
+      "Power and hierarchy"
+    ],
+    "setting": "A fictional fantasy novel becomes the world of its reader.",
+    "url": "https://www.hbglibrary.com/titles/sarah-rees-brennan/all-hail-chaos/9780316568746/"
+  },
+  {
+    "name": "Saint of Steel / Swordheart",
+    "universe": "World of the White Rat",
+    "author": "T. Kingfisher",
+    "titles": [
+      "Swordheart",
+      "Paladin's Grace",
+      "Paladin's Strength",
+      "Paladin’s Hope"
+    ],
+    "themes": [
+      "Faith",
+      "Magic",
+      "Romance",
+      "Mystery"
+    ],
+    "setting": "A shared fantasy setting including the White Rat religious order, paladins and enchanted weapons.",
+    "url": "https://en.wikipedia.org/wiki/Swordheart"
+  },
+  {
+    "name": "The Final Architecture",
+    "universe": "The Final Architecture",
+    "author": "Adrian Tchaikovsky",
+    "titles": [
+      "Shards of Earth"
+    ],
+    "themes": [
+      "Space opera",
+      "Alien civilizations",
+      "Exploration",
+      "Survival"
+    ],
+    "setting": "Humanity struggles to survive a galaxy threatened by enormous alien intelligences.",
+    "url": "https://www.hachettebookgroup.com/titles/adrian-tchaikovsky/shards-of-earth/9780316705844/"
+  },
+  {
+    "name": "In My Defense",
+    "universe": "In My Defense",
+    "author": "J. Drude",
+    "titles": [
+      "Turret Mage",
+      "Machine Mage",
+      "Mecha Mage"
+    ],
+    "themes": [
+      "Game systems",
+      "Technology",
+      "Magic",
+      "Survival"
+    ],
+    "setting": "A mechanic enters an unfamiliar fantasy world linked to a cosmic game-like system.",
+    "url": "https://podiumentertainment.com/titles/109515/turret-mage"
+  },
+  {
+    "name": "La Tercera Rebelión",
+    "universe": "La Tercera Rebelión",
+    "titles": [
+      "La Tercera Rebelion",
+      "Muerte Al Jíbari"
+    ],
+    "themes": [
+      "Survival",
+      "Exploration",
+      "Technology",
+      "Rebellion"
+    ],
+    "setting": "A post-apocalyptic Puerto Rico informed by Caribbean and Taíno heritage.",
+    "url": "https://jdeltrono.com/"
+  },
+  {
+    "name": "The Murderbot Diaries",
+    "universe": "The Murderbot Diaries",
+    "author": "Martha Wells",
+    "titles": [
+      "All Systems Red"
+    ],
+    "themes": [
+      "Artificial intelligence",
+      "Identity",
+      "Exploration",
+      "Alien civilizations"
+    ],
+    "setting": "A science-fiction universe of corporate-controlled space exploration and autonomous artificial beings.",
+    "url": "https://openlibrary.org/works/OL17914663W"
+  }
+]
