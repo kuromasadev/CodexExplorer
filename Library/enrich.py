@@ -34,35 +34,79 @@ def chunks(items,n):return [items[i:i+n] for i in range(0,len(items),n)]
 def ds(value):
  if isinstance(value,list):return value
  return []
+DATE=r'(?:\d{4}/\d{1,2}(?:/\d{1,2})?|\d{4}-\d{2}(?:-\d{2})?)'
+def clean_date(v):
+ if not re.fullmatch(DATE,str(v or '').strip()):return ''
+ parts=[int(x) for x in re.split('[-/]',v.strip())]
+ try:
+  datetime.date(parts[0],parts[1],parts[2] if len(parts)==3 else 1)
+ except ValueError:return ''
+ return '-'.join(str(x).zfill(4 if i==0 else 2) for i,x in enumerate(parts))
+def periods(value,last):
+ result=[]
+ for segment in re.split(r'[,;\n]+',value or ''):
+  segment=segment.strip()
+  m=re.fullmatch(r'('+DATE+r')(?:\s*[-–—]\s*('+DATE+r'))?',segment)
+  if not m:
+   if segment:print('Unparsed reading date segment:',segment,file=sys.stderr)
+   continue
+  first=clean_date(m[1]);end=clean_date(m[2]) if m[2] else first
+  if not end or (m[2] and not first):continue
+  if m[2] and first>end:print('Reversed reading date range:',segment,file=sys.stderr);continue
+  result.append({'start':first if m[2] else None,'end':end})
+ last=clean_date(last)
+ if last and not any(x['end']==last for x in result):result.append({'start':None,'end':last})
+ return sorted({(x['start'],x['end']):x for x in result}.values(),key=lambda x:(x['end'],x['start'] or ''))
 def import_csv(path, old):
- with open(path,encoding='utf-8-sig',newline='') as f: rows=list(csv.DictReader(f))
+ with open(path,encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f))
  if not rows or not any(norm(k)=='title' for k in rows[0]):raise ValueError('Expected StoryGraph export with Title header')
- map_id={ (norm(x['title']),norm(x['author'])):x for x in old if x['source']=='StoryGraph export'}
+ map_id={(norm(x['title']),norm(x['author'])):x for x in old if x['source']=='StoryGraph export'}
  by_isbn={isbn(x['isbn']):x for x in old if isbn(x['isbn']) and x['source']=='StoryGraph export'}
  output={}
  statusmap={'read':'read','currentlyreading':'currently-reading','toread':'to-read','didnotfinish':'did-not-finish','dnf':'did-not-finish'}
- for i,row in enumerate(rows):
+ priority={'read':4,'currently-reading':3,'did-not-finish':2,'to-read':1,'unspecified':0}
+ traits={'plotDriven':'Character- or Plot-Driven?','characterDevelopment':'Strong Character Development?','loveableCharacters':'Loveable Characters?','diverseCharacters':'Diverse Characters?','flawedCharacters':'Flawed Characters?'}
+ for row in rows:
   r={norm(k):v for k,v in row.items() if k}
   def val(*names):
    return next((str(r.get(norm(n),'')).strip() for n in names if r.get(norm(n))), '')
-  title=val('Title'); author=val('Authors','Author') or 'Author not recorded'
+  title=val('Title');author=val('Authors','Author') or 'Author not recorded'
   if not title:continue
-  rawisbn=val('ISBN/UID','ISBN','ISBN13','ISBN-13'); key=(norm(title),norm(author))
-  candidate=by_isbn.get(isbn(rawisbn));prev=(candidate if candidate and match(candidate,title,[author]) else None) or map_id.get(key) or {}
+  rawisbn=val('ISBN/UID','ISBN','ISBN13','ISBN-13');key=(norm(title),norm(author))
+  candidate=by_isbn.get(isbn(rawisbn));prev=map_id.get(key) or (candidate if candidate and match(candidate,title,[author]) else None) or {}
   status=statusmap.get(norm(val('Read Status','Status')),'unspecified')
   try:rating=float(val('Star Rating','Rating'));rating=rating if 0<=rating<=5 else None
   except ValueError:rating=None
-  dates=re.findall(r'\d{4}[-/]\d{1,2}(?:[-/]\d{1,2})?',val('Dates Read','Last Date Read','Date Read','Last Read'))
-  dates=sorted(set('-'.join(str(int(v)).zfill(4 if i==0 else 2) for i,v in enumerate(re.split('[-/]',d))) for d in dates))
-  b={'id':prev.get('id') or 'sg-'+__import__('hashlib').sha256(('|'.join(key)).encode()).hexdigest()[:15], 'title':title,'author':author,'status':status,'owned':norm(val('Owned?','Owned')) in ('yes','true','1'), 'rating':rating, 'added':val('Date Added','Added'), 'last':dates[-1] if dates else '', 'readDates':dates,'moods':val('Moods'),'pace':val('Pace'),'format':val('Format'),'isbn':rawisbn,'editions':1,'genre':prev.get('genre','Unclassified'),'reason':'','source':'StoryGraph export'}
-  if key in output:
-   existing=output[key]; existing['editions']+=1; existing['owned']|=b['owned']; existing['readDates']=sorted(set(existing['readDates']+b['readDates'])); existing['last']=max(existing['last'],b['last'])
-   if status=='read' and existing['status']!='read':b.update(editions=existing['editions'],owned=existing['owned'],readDates=existing['readDates'],last=existing['last']);output[key]=b
-   elif existing['rating'] is None:existing['rating']=rating
-  else:output[key]=b
+  try:count=max(0,int(val('Read Count')))
+  except ValueError:count=None
+  pp=periods(val('Dates Read'),val('Last Date Read','Date Read','Last Read'))
+  dates=sorted({x['end'] for x in pp})
+  owned=norm(val('Owned?','Owned')) in ('yes','true','1');format=val('Format');contrib=val('Contributors')
+  edition={'isbn':rawisbn,'format':format,'owned':owned,'status':status,'readCount':count}
+  if contrib:edition['contributors']=contrib
+  b={'id':prev.get('id') or 'sg-'+__import__('hashlib').sha256(('|'.join(key)).encode()).hexdigest()[:15],'title':title,'author':author,'status':status,'owned':owned,'rating':rating,'added':clean_date(val('Date Added','Added')),'last':dates[-1] if dates else '', 'readDates':dates,'readingPeriods':pp,'readCount':count,'moods':val('Moods'),'pace':val('Pace'),'format':format,'isbn':rawisbn,'editions':1,'editionRecords':[edition],'contributors':[contrib] if contrib else [],'readingTraits':{k:val(v) for k,v in traits.items() if val(v)},'genre':prev.get('genre','Unclassified'),'reason':prev.get('reason',''),'source':'StoryGraph export','snapshotDate':datetime.date.today().isoformat()}
+  if key not in output:output[key]=b;continue
+  existing=output[key]
+  # Prefer the more informative status, then the previously matched edition for stable metadata.
+  choose=priority[b['status']]>priority[existing['status']] or (b['status']==existing['status'] and b['isbn']==prev.get('isbn') and existing['isbn']!=prev.get('isbn'))
+  primary,other=(b,existing) if choose else (existing,b)
+  primary['editions']=existing['editions']+1;primary['owned']=existing['owned'] or b['owned']
+  primary['editionRecords']=existing['editionRecords']+b['editionRecords']
+  primary['contributors']=list(dict.fromkeys(existing['contributors']+b['contributors']))
+  primary['readDates']=sorted(set(existing['readDates']+b['readDates']))
+  primary['last']=max(existing['last'],b['last'])
+  primary['readingPeriods']=sorted({(x['start'],x['end']):x for x in existing['readingPeriods']+b['readingPeriods']}.values(),key=lambda x:(x['end'],x['start'] or ''))
+  counts=[e['readCount'] for e in primary['editionRecords'] if e['readCount'] is not None]
+  primary['readCount']=sum(counts) if counts else None
+  primary['readingTraits']={**other['readingTraits'],**primary['readingTraits']}
+  if primary['rating'] is None:primary['rating']=other['rating']
+  for field in ('moods','pace'):
+   if not primary[field]:primary[field]=other[field]
+  output[key]=primary
  catalog=list(output.values())+[b for b in old if b['source']!='StoryGraph export' and (norm(b['title']),norm(b['author'])) not in output]
+ if len({x['id'] for x in catalog})!=len(catalog):raise ValueError('Duplicate stable IDs; review edition matches before publishing')
  DB.write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
- print('Imported',len(output),'works; retained',len(catalog)-len(output),'editorial suggestions')
+ print('Imported',len(rows),'edition rows into',len(output),'title/author records; retained',len(catalog)-len(output),'editorial suggestions')
  return catalog
 def txt(v):
  return v.get('value','') if isinstance(v,dict) else v if isinstance(v,str) else ''
@@ -114,7 +158,7 @@ def enrich(catalog,force=False):
  save()
  print('Done:',sum(bool(m.get('work') or m.get('edition')) for m in meta.values()),'matches,',len(authors),'authors',flush=True)
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('--csv');p.add_argument('--force',action='store_true');args=p.parse_args()
+ p=argparse.ArgumentParser();p.add_argument('--csv');p.add_argument('--force',action='store_true');p.add_argument('--import-only',action='store_true',help='Import CSV without requesting bibliographic metadata');args=p.parse_args()
  catalog=json.loads(DB.read_text())
  if args.csv:catalog=import_csv(args.csv,catalog)
- enrich(catalog,args.force)
+ if not args.import_only:enrich(catalog,args.force)
