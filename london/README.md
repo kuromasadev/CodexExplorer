@@ -1,7 +1,7 @@
 # London, together
 
 A map-based ten-day England anniversary planner in `CodexExplorer/london`.
-The original 93 attraction IDs are preserved in `public/data/attractions.json`, expanded to 138 records (including all 14 saved Maps places and friend recommendations).
+The original 93 attraction IDs are preserved in `public/data/attractions.json`, expanded to 175 records (including all 14 saved Maps places, friend recommendations, and the December 26 shortlist).
 
 ## Run
 
@@ -18,7 +18,7 @@ Use `PORT` and `HOST` to change the listener; localhost is the default.
 ## Plan
 
 - Ten days initially span October 9–18, 2027, including departure day. UK arrival is October 10. Change the start date in Trip settings.
-- Search and filter by priority, best visit time, reservation guidance or booking status, transportation modes and transit proximity, geography, assumed visit length, and unscheduled status. Excluded source options stay hidden until enabled.
+- Search and filter by priority, recommendation source (including **December 26 shortlist**), best visit time, reservation guidance or booking status, transportation modes and transit proximity, geography, assumed visit length, and unscheduled status. Excluded source options stay hidden until enabled.
 - Drag a directory card onto a day tab or the selected day's list. Drag stops to reorder or move them between days in All days. The + buttons, move-to-day menus, and earlier/later buttons provide touch and keyboard alternatives.
 - Click a place for its source details, edit priority or booking status, and open its website or Google Maps. Booking flags are manual records; this application does not make reservations.
 - Visit durations are editable category-based assumptions, not verified opening hours or booked slots. Day start times use Europe/London, including British Summer Time.

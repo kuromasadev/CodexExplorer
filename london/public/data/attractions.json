@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "England 15th anniversary 2027",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-26",
   "travel_dates": {
     "departure": "2027-10-09",
     "arrival_uk": "2027-10-10",
@@ -18,15 +18,17 @@
     "Ireland entries are historical discussion only and explicitly excluded from the England trip.",
     "Event and generic experience coordinates are null when venue not determined.",
     "Updated 2026-12-17: merged the earlier anniversary discussion, all 14 saved Google Maps places (3 existing matches, 11 additions), and friend recommendations. Source tags identify provenance; candidate entries are not chosen activities. A compressed six-night stay was discussed, but the website's existing ten-day planning canvas/dates and saved itinerary format are retained until explicitly changed.",
-    "The Frenchie is the likely duck burger stall. The friend's ambiguous 'great babies of London' restaurant name was not identifiable and was not invented. Shoreditch and Tower Bridge are separate neighborhoods; Park Row's original site is closed. Scotland and Ireland alternatives are excluded from the England itinerary."
+    "The Frenchie is the likely duck burger stall. The friend's ambiguous 'great babies of London' restaurant name was not identifiable and was not invented. Shoreditch and Tower Bridge are separate neighborhoods; Park Row's original site is closed. Scotland and Ireland alternatives are excluded from the England itinerary.",
+    "Updated 2026-12-26: added the newly discussed England experience shortlist as optional ideas; seasonal/programme-led entries remain schedule-dependent. Ceremony of the Keys, Cotswolds villages and Kielder Observatory were reconciled to existing IDs; the Cotswolds remains previously excluded, visible through Include excluded options. North York Moors dark skies is a separate alternative. No itinerary, saved bookings or prior priority decisions changed. New pins and transit estimates are approximate, TBA locations are unpinned, and October 2027 event dates are not confirmed."
   ],
   "summary": {
-    "total_entries": 138,
-    "england_entries": 119,
+    "total_entries": 175,
+    "england_entries": 156,
     "ireland_discussed_but_excluded": 17,
     "scotland_discussed_but_excluded": 2,
     "google_maps_entries": 14,
-    "friend_recommendation_entries": 19
+    "friend_recommendation_entries": 19,
+    "dec_26_shortlist_entries": 40
   },
   "attractions": [
     {
@@ -4389,7 +4391,8 @@
         }
       ],
       "source_tags": [
-        "prior_trip_discussion"
+        "prior_trip_discussion",
+        "dec_26_shortlist"
       ]
     },
     {
@@ -4557,7 +4560,8 @@
         }
       ],
       "source_tags": [
-        "prior_trip_discussion"
+        "prior_trip_discussion",
+        "dec_26_shortlist"
       ]
     },
     {
@@ -5569,7 +5573,8 @@
         }
       ],
       "source_tags": [
-        "friend_recommendation"
+        "friend_recommendation",
+        "dec_26_shortlist"
       ]
     },
     {
@@ -5612,6 +5617,1582 @@
       ],
       "source_tags": [
         "friend_recommendation"
+      ]
+    },
+    {
+      "id": "dennis-severs-house",
+      "name": "Dennis Severs’ House",
+      "category": "historic house experience",
+      "region": "Spitalfields London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5205,
+        "longitude": -0.0781,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Dennis Severs’ House, Spitalfields London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Liverpool Street railway / Underground",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Atmospheric historic interiors that tell the story of an imagined household through objects, sound and lighting.",
+      "official_or_reference_url": "https://www.visitlondon.com/things-to-do/place/50657-dennis-severs-house",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Dennis%20Severs%E2%80%99%20House%2C%20Spitalfields%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Dennis Severs’ House, Spitalfields London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "the-lost-estate",
+      "name": "The Lost Estate — immersive theatrical dinner",
+      "category": "dining theatre experience",
+      "region": "London venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "The Lost Estate — immersive theatrical dinner, London venue TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Story-led dinner combining live performance, music and food. Choose a production and venue once the October 2027 programme is published.",
+      "official_or_reference_url": "https://thelostestate.com/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=The%20Lost%20Estate%20%E2%80%94%20immersive%20theatrical%20dinner%2C%20London%20venue%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "The Lost Estate — immersive theatrical dinner, London venue TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "crystal-maze-live-london",
+      "name": "The Crystal Maze Live Experience",
+      "category": "immersive games experience",
+      "region": "West End London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5102,
+        "longitude": -0.1345,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "The Crystal Maze Live Experience, West End London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Piccadilly Circus Underground",
+        "walk_minutes_estimate": 3,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Team-based physical, mental and skill challenges inspired by the television game show; check ticket and group arrangements for two adults.",
+      "official_or_reference_url": "https://the-crystal-maze.com/london",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=The%20Crystal%20Maze%20Live%20Experience%2C%20West%20End%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "The Crystal Maze Live Experience, West End London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "jorvik-viking-centre",
+      "name": "JORVIK Viking Centre",
+      "category": "immersive museum",
+      "region": "York",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 53.9573,
+        "longitude": -1.0808,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "JORVIK Viking Centre, York, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "York railway station",
+        "walk_minutes_estimate": 15,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Reconstructed Viking-age York and archaeological exhibits; an indoor historic experience suited to a York stop.",
+      "official_or_reference_url": "https://www.jorvikvikingcentre.co.uk/opening-times/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=JORVIK%20Viking%20Centre%2C%20York%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "JORVIK Viking Centre, York, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "postal-museum-mail-rail",
+      "name": "Mail Rail at The Postal Museum",
+      "category": "museum and underground railway",
+      "region": "Clerkenwell London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5245,
+        "longitude": -0.1136,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Mail Rail at The Postal Museum, Clerkenwell London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Farringdon railway / Underground",
+        "walk_minutes_estimate": 13,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Ride the former underground postal railway and explore the history of Britain's mail network.",
+      "official_or_reference_url": "https://www.visitlondon.com/things-to-do/place/74189-the-postal-museum-and-mail-rail",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Mail%20Rail%20at%20The%20Postal%20Museum%2C%20Clerkenwell%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Mail Rail at The Postal Museum, Clerkenwell London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "york-theatrical-ghost-walk",
+      "name": "Theatrical York ghost walk",
+      "category": "guided evening walk",
+      "region": "York",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Theatrical York ghost walk, York, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Atmospheric guided storytelling through York's old streets; choose an operator and meeting point before planning the route.",
+      "official_or_reference_url": "https://hauntedyork.com/ghost-walks/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Theatrical%20York%20ghost%20walk%2C%20York%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Theatrical York ghost walk, York, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "yorks-chocolate-story",
+      "name": "York’s Chocolate Story",
+      "category": "food experience",
+      "region": "York",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 53.9595,
+        "longitude": -1.0812,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "York’s Chocolate Story, York, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "York railway station",
+        "walk_minutes_estimate": 15,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Guided exploration of York's chocolate-making history with chocolate-themed activities.",
+      "official_or_reference_url": "https://www.yorkschocolatestory.com/whats-on/classic-guided-tour/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=York%E2%80%99s%20Chocolate%20Story%2C%20York%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "York’s Chocolate Story, York, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "traditional-sunday-roast",
+      "name": "Traditional Sunday roast in a historic pub",
+      "category": "pub dining experience",
+      "region": "London or York venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Traditional Sunday roast in a historic pub, London or York venue TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Choose a pub and reserve a Sunday lunch table when available.",
+      "description": "Plan a classic Sunday roast at a historic pub; select a venue and confirm Sunday's service and table availability.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Traditional%20Sunday%20roast%20in%20a%20historic%20pub%2C%20London%20or%20York%20venue%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Traditional Sunday roast in a historic pub, London or York venue TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "british-cooking-class",
+      "name": "British cooking class",
+      "category": "cooking workshop",
+      "region": "London venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "British cooking class, London venue TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Hands-on class exploring British recipes and culinary traditions; provider and menu to be selected.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=British%20cooking%20class%2C%20London%20venue%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "British cooking class, London venue TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "british-indian-food-experience",
+      "name": "British Indian food experience",
+      "category": "food experience",
+      "region": "London venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "British Indian food experience, London venue TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Explore British Indian food through a guided tasting, restaurant meal or cookery class; pick a specific format and provider.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=British%20Indian%20food%20experience%2C%20London%20venue%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "British Indian food experience, London venue TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "perfume-making-workshop",
+      "name": "Perfume-making workshop",
+      "category": "creative workshop",
+      "region": "London venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Perfume-making workshop, London venue TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Blend a personal fragrance together with expert guidance; provider and workshop time still to be selected.",
+      "official_or_reference_url": "https://theperfumestudio.com/pages/perfume-design-london",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Perfume-making%20workshop%2C%20London%20venue%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Perfume-making workshop, London venue TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "choral-evensong",
+      "name": "Choral Evensong",
+      "category": "choral service",
+      "region": "London church TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Choral Evensong, London church TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Generally worship rather than a ticketed performance; confirm the chosen church's admission arrangements.",
+      "description": "Attend an evening choral service in a historic church or cathedral, such as Westminster Abbey; verify service schedule and access.",
+      "official_or_reference_url": "https://www.westminster-abbey.org/visit-us/what-to-see-and-do",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Choral%20Evensong%2C%20London%20church%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Choral Evensong, London church TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "royal-ballet-or-opera",
+      "name": "Royal Ballet or Royal Opera",
+      "category": "theatre performance",
+      "region": "Covent Garden London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 51.513,
+        "longitude": -0.122,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Royal Ballet or Royal Opera, Covent Garden London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Covent Garden Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "See a ballet or opera at the Royal Opera House; choose a production after the October 2027 season is announced.",
+      "official_or_reference_url": "https://www.rbo.org.uk/about/the-royal-ballet-and-opera",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Royal%20Ballet%20or%20Royal%20Opera%2C%20Covent%20Garden%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Royal Ballet or Royal Opera, Covent Garden London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "bfi-london-film-festival",
+      "name": "BFI London Film Festival",
+      "category": "film festival",
+      "region": "London venues TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "BFI London Film Festival, London venues TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Film screenings and special events; 2027 dates, venues and programme remain to be checked.",
+      "official_or_reference_url": "https://www.bfi.org.uk/bfi-festivals",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=BFI%20London%20Film%20Festival%2C%20London%20venues%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "BFI London Film Festival, London venues TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "cambridge-punting",
+      "name": "Punting in Cambridge",
+      "category": "boat experience",
+      "region": "Cambridge",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Punting in Cambridge, Cambridge, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK",
+          "BOAT"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended if a specific guided tour is desired; choose a licensed operator.",
+      "description": "A guided punt along the River Cam and college Backs; select a licensed departure point and allow for weather.",
+      "official_or_reference_url": "https://www.cambridge.gov.uk/punting",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Punting%20in%20Cambridge%2C%20Cambridge%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Punting in Cambridge, Cambridge, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "falconry-experience",
+      "name": "Falconry experience",
+      "category": "wildlife experience",
+      "region": "England venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Falconry experience, England venue TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "TAXI"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Hands-on birds-of-prey experience; select a reputable operator with suitable public-transport or taxi access.",
+      "official_or_reference_url": null,
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Falconry%20experience%2C%20England%20venue%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Falconry experience, England venue TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "thames-speedboat-adventure",
+      "name": "Thames speedboat adventure",
+      "category": "boat experience",
+      "region": "South Bank London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5034,
+        "longitude": -0.1196,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Thames speedboat adventure, South Bank London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK",
+          "BOAT"
+        ],
+        "nearest_transit": "Waterloo railway / Underground",
+        "walk_minutes_estimate": 9,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "High-speed sightseeing trip on the Thames, distinct from a conventional river cruise. Reference operator departs from London Eye Pier; check weather and boarding requirements.",
+      "official_or_reference_url": "https://www.thamesrockets.com/ultimate-london-adventure/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Thames%20speedboat%20adventure%2C%20South%20Bank%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Thames speedboat adventure, South Bank London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "speedwell-cavern",
+      "name": "Speedwell Cavern — underground boat ride",
+      "category": "cave and boat experience",
+      "region": "Castleton Derbyshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 53.3427,
+        "longitude": -1.7985,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Speedwell Cavern — underground boat ride, Castleton Derbyshire, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "TAXI",
+          "WALK"
+        ],
+        "nearest_transit": "Hope railway station, then local transfer",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "An underground boat trip through a former lead mine near Castleton; check physical access, operating hours and rural connections.",
+      "official_or_reference_url": "https://speedwellcavern.co.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Speedwell%20Cavern%20%E2%80%94%20underground%20boat%20ride%2C%20Castleton%20Derbyshire%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Speedwell Cavern — underground boat ride, Castleton Derbyshire, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "traditional-narrowboat-ride",
+      "name": "Traditional English narrowboat ride",
+      "category": "canal boat experience",
+      "region": "England venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Traditional English narrowboat ride, England venue TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK",
+          "BOAT"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "A leisurely canal trip aboard a traditional narrowboat; select the canal, departure point and an operator after deciding the route.",
+      "official_or_reference_url": "https://canalrivertrust.org.uk/boating/go-boating/boat-holidays-and-trips/boat-trips",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Traditional%20English%20narrowboat%20ride%2C%20England%20venue%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Traditional English narrowboat ride, England venue TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "whitby",
+      "name": "Whitby — coastal town",
+      "category": "coastal neighborhood",
+      "region": "Whitby North Yorkshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 54.4863,
+        "longitude": -0.6172,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Whitby — coastal town, Whitby North Yorkshire, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Whitby railway station",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours and October 2027 arrangements.",
+      "description": "Harbour, old town and coastal atmosphere, with the option of pairing it with North York Moors Railway travel or Whitby Abbey. Confirm rail connections.",
+      "official_or_reference_url": "https://visitnorthyorkshire.com/places/whitby/visiting-whitby",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Whitby%20%E2%80%94%20coastal%20town%2C%20Whitby%20North%20Yorkshire%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Whitby — coastal town, Whitby North Yorkshire, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "gods-own-junkyard",
+      "name": "God’s Own Junkyard",
+      "category": "art gallery",
+      "region": "Walthamstow London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 51.5848,
+        "longitude": -0.0104,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "God’s Own Junkyard, Walthamstow London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Walthamstow Central",
+        "walk_minutes_estimate": 16,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours and October 2027 arrangements.",
+      "description": "Colourful neon art and vintage signs; current opening is concentrated on weekends, so confirm 2027 hours.",
+      "official_or_reference_url": "https://www.godsownjunkyard.co.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=God%E2%80%99s%20Own%20Junkyard%2C%20Walthamstow%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "God’s Own Junkyard, Walthamstow London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "columbia-road-flower-market",
+      "name": "Columbia Road Flower Market",
+      "category": "market",
+      "region": "East London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 51.5299,
+        "longitude": -0.0701,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Columbia Road Flower Market, East London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Hoxton Overground",
+        "walk_minutes_estimate": 9,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours and October 2027 arrangements.",
+      "description": "A Sunday flower market lined with independent shops; confirm Sunday opening and aim for the morning.",
+      "official_or_reference_url": "https://columbiaroadmarket.co.uk/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Columbia%20Road%20Flower%20Market%2C%20East%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Columbia Road Flower Market, East London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "thermae-bath-spa",
+      "name": "Thermae Bath Spa",
+      "category": "thermal spa experience",
+      "region": "Bath",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.3804,
+        "longitude": -2.3616,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Thermae Bath Spa, Bath, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Bath Spa railway station",
+        "walk_minutes_estimate": 10,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Relax in natural thermal waters, including the rooftop pool where available; a potential anniversary treat on a Bath excursion.",
+      "official_or_reference_url": "https://www.thermaebathspa.com/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Thermae%20Bath%20Spa%2C%20Bath%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Thermae Bath Spa, Bath, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "kew-gardens-autumn",
+      "name": "Kew Gardens in autumn",
+      "category": "botanical garden",
+      "region": "Kew London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4787,
+        "longitude": -0.2956,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Kew Gardens in autumn, Kew London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Kew Gardens Underground / Overground",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Autumn foliage, glasshouses and garden landscapes; check seasonal opening hours and any special event.",
+      "official_or_reference_url": "https://www.kew.org/kew-gardens/visit-kew-gardens",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Kew%20Gardens%20in%20autumn%2C%20Kew%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Kew Gardens in autumn, Kew London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "british-library-treasures",
+      "name": "British Library Treasures Gallery",
+      "category": "historic library exhibition",
+      "region": "St Pancras London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5299,
+        "longitude": -0.1276,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "British Library Treasures Gallery, St Pancras London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "King’s Cross St Pancras",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Walk-in generally possible; confirm opening hours and October 2027 arrangements.",
+      "description": "Browse significant books, manuscripts and other collections in the Sir John Ritblat Gallery; individual displays may rotate.",
+      "official_or_reference_url": "https://events.bl.uk/exhibitions/treasures-of-the-british-library",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=British%20Library%20Treasures%20Gallery%2C%20St%20Pancras%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "British Library Treasures Gallery, St Pancras London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "bletchley-park",
+      "name": "Bletchley Park",
+      "category": "historic museum",
+      "region": "Bletchley Buckinghamshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.9978,
+        "longitude": -0.741,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Bletchley Park, Bletchley Buckinghamshire, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "WALK"
+        ],
+        "nearest_transit": "Bletchley railway station",
+        "walk_minutes_estimate": 8,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Historic wartime codebreaking site with exhibits on cryptography and computing; a rail day trip north of London.",
+      "official_or_reference_url": "https://www.bletchleypark.org.uk/wp-content/uploads/2025/02/Visitor-map_online-Final-Jan25.pdf",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Bletchley%20Park%2C%20Bletchley%20Buckinghamshire%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Bletchley Park, Bletchley Buckinghamshire, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "st-pauls-secret-spaces",
+      "name": "St Paul’s Cathedral — secret spaces / Treasures Tour",
+      "category": "historic architecture guided tour",
+      "region": "City of London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 51.5138,
+        "longitude": -0.0984,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "St Paul’s Cathedral — secret spaces / Treasures Tour, City of London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "St Paul’s Underground",
+        "walk_minutes_estimate": 4,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Tour the cathedral's upper-level Triforium and other normally less visible spaces where offered. Tours involve stairs; verify availability and access.",
+      "official_or_reference_url": "https://www.stpauls.co.uk/guided-and-self-guided-tours",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=St%20Paul%E2%80%99s%20Cathedral%20%E2%80%94%20secret%20spaces%20%2F%20Treasures%20Tour%2C%20City%20of%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "St Paul’s Cathedral — secret spaces / Treasures Tour, City of London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "highgate-cemetery",
+      "name": "Highgate Cemetery",
+      "category": "historic cemetery tour",
+      "region": "Highgate London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5674,
+        "longitude": -0.1465,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Highgate Cemetery, Highgate London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Archway Underground",
+        "walk_minutes_estimate": 18,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Explore historic cemetery architecture and woodland graves respectfully; check which areas require a tour or admission ticket.",
+      "official_or_reference_url": "https://www.visitlondon.com/things-to-do/place/149369-highgate-cemetery",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Highgate%20Cemetery%2C%20Highgate%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Highgate Cemetery, Highgate London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "royal-observatory-greenwich",
+      "name": "Royal Observatory Greenwich",
+      "category": "astronomy museum",
+      "region": "Greenwich London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4769,
+        "longitude": -0.0005,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Royal Observatory Greenwich, Greenwich London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BOAT",
+          "WALK"
+        ],
+        "nearest_transit": "Greenwich railway / DLR",
+        "walk_minutes_estimate": 19,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Explore the history of astronomy, navigation and timekeeping, including the historic meridian; allow time for the uphill park walk.",
+      "official_or_reference_url": "https://www.rmg.co.uk/royal-observatory",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Royal%20Observatory%20Greenwich%2C%20Greenwich%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Royal Observatory Greenwich, Greenwich London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "blenheim-palace",
+      "name": "Blenheim Palace",
+      "category": "historic palace",
+      "region": "Woodstock Oxfordshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.8416,
+        "longitude": -1.3613,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Blenheim Palace, Woodstock Oxfordshire, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "TAXI",
+          "WALK"
+        ],
+        "nearest_transit": "Oxford railway station, then local bus or taxi",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "ALL DAY",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Grand palace, landscaped park and gardens; could complement an Oxford-based excursion.",
+      "official_or_reference_url": "https://www.blenheimpalace.com/visitus/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Blenheim%20Palace%2C%20Woodstock%20Oxfordshire%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Blenheim Palace, Woodstock Oxfordshire, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "cutty-sark",
+      "name": "Cutty Sark",
+      "category": "maritime museum",
+      "region": "Greenwich London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4828,
+        "longitude": -0.0096,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Cutty Sark, Greenwich London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BOAT",
+          "WALK"
+        ],
+        "nearest_transit": "Cutty Sark DLR",
+        "walk_minutes_estimate": 5,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Visit the historic tea clipper and explore its maritime history; combine with the Royal Observatory if time allows.",
+      "official_or_reference_url": "https://www.rmg.co.uk/cutty-sark",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Cutty%20Sark%2C%20Greenwich%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Cutty Sark, Greenwich London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "natural-history-museum-london",
+      "name": "Natural History Museum",
+      "category": "museum",
+      "region": "South Kensington London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.4967,
+        "longitude": -0.1764,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Natural History Museum, South Kensington London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "South Kensington Underground",
+        "walk_minutes_estimate": 6,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Check whether free timed tickets or separate paid exhibition tickets are recommended.",
+      "description": "Natural history exhibits, dinosaurs and dramatic museum architecture; check admission and ticket guidance.",
+      "official_or_reference_url": "https://www.nhm.ac.uk/visit.html",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Natural%20History%20Museum%2C%20South%20Kensington%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Natural History Museum, South Kensington London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "churchill-war-rooms",
+      "name": "Churchill War Rooms",
+      "category": "historic museum",
+      "region": "Westminster London",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "candidate",
+      "location": {
+        "latitude": 51.5021,
+        "longitude": -0.129,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Churchill War Rooms, Westminster London, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "TUBE",
+          "WALK"
+        ],
+        "nearest_transit": "Westminster Underground",
+        "walk_minutes_estimate": 7,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "AM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Explore the preserved wartime government bunker and exhibits on Churchill and Britain's wartime leadership.",
+      "official_or_reference_url": "https://tickets.iwm.org.uk/category/58814?branches.branchID=2995",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Churchill%20War%20Rooms%2C%20Westminster%20London%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Churchill War Rooms, Westminster London, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "blackpool-illuminations",
+      "name": "Blackpool Illuminations",
+      "category": "seasonal light festival",
+      "region": "Blackpool Lancashire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 53.8159,
+        "longitude": -3.0552,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Blackpool Illuminations, Blackpool Lancashire, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "TRAM",
+          "WALK"
+        ],
+        "nearest_transit": "Blackpool North railway station",
+        "walk_minutes_estimate": 15,
+        "near_transit": "YES",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "NO",
+      "reservation_guidance": "Usually viewed from public areas; verify 2027 dates and any ticketed events.",
+      "description": "Seasonal lights along Blackpool's seafront; pin is an approximate town-centre reference. Confirm 2027 dates and show schedule; substantial excursion from London.",
+      "official_or_reference_url": "https://www.visitlancashire.com/events/blackpool-illuminations-2026",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Blackpool%20Illuminations%2C%20Blackpool%20Lancashire%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Blackpool Illuminations, Blackpool Lancashire, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "whitby-abbey-illuminated",
+      "name": "Illuminated Whitby Abbey",
+      "category": "seasonal historic site event",
+      "region": "Whitby North Yorkshire",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": 54.488,
+        "longitude": -0.6075,
+        "coordinate_precision": "approximate_map_pin",
+        "geocoding_query": "Illuminated Whitby Abbey, Whitby North Yorkshire, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "WALK"
+        ],
+        "nearest_transit": "Whitby railway station",
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Historic abbey ruins illuminated for a seasonal event if offered; historically tied to late October near Halloween, so do not assume it overlaps fall break.",
+      "official_or_reference_url": "https://www.english-heritage.org.uk/visit/places/whitby-abbey",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Illuminated%20Whitby%20Abbey%2C%20Whitby%20North%20Yorkshire%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Illuminated Whitby Abbey, Whitby North Yorkshire, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "north-york-moors-dark-skies",
+      "name": "Dark-sky experiences — North York Moors",
+      "category": "stargazing",
+      "region": "North Yorkshire venue TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Dark-sky experiences — North York Moors, North Yorkshire venue TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "TAXI"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Look for guided stargazing or an autumn dark-skies event in the North York Moors, an alternative to Kielder; subject to dates, cloud cover and nighttime transport.",
+      "official_or_reference_url": "https://www.darkskiesnationalparks.org.uk/north-york-moors-events",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Dark-sky%20experiences%20%E2%80%94%20North%20York%20Moors%2C%20North%20Yorkshire%20venue%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Dark-sky experiences — North York Moors, North Yorkshire venue TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
+      ]
+    },
+    {
+      "id": "halloween-castle-trails",
+      "name": "Halloween castle trails",
+      "category": "seasonal castle event",
+      "region": "England castle TBA",
+      "country": "United Kingdom",
+      "trip_scope": "england",
+      "priority": "optional",
+      "planning_status": "schedule_dependent",
+      "location": {
+        "latitude": null,
+        "longitude": null,
+        "coordinate_precision": "not_geocoded",
+        "geocoding_query": "Halloween castle trails, England castle TBA, United Kingdom"
+      },
+      "access": {
+        "modes": [
+          "RAIL",
+          "BUS",
+          "TAXI",
+          "WALK"
+        ],
+        "nearest_transit": null,
+        "walk_minutes_estimate": null,
+        "near_transit": "UNKNOWN",
+        "notes": "Approximate planning access only; verify stations, walking times, transfers and October 2027 conditions before travel. Venue or departure point remains unconfirmed where TBA."
+      },
+      "best_time": "PM",
+      "reservation_needed": "YES",
+      "reservation_guidance": "Advance booking recommended; verify October 2027 availability and arrangements.",
+      "description": "Seasonal spooky events or trails at a historic castle; choose a site only after its October 2027 calendar is known, as some events may begin after fall break.",
+      "official_or_reference_url": "https://www.english-heritage.org.uk/halloween/creepy-castles-to-visit/",
+      "images": [
+        {
+          "url": null,
+          "search_url": "https://commons.wikimedia.org/w/index.php?search=Halloween%20castle%20trails%2C%20England%20castle%20TBA%2C%20United%20Kingdom&title=Special:MediaSearch&type=image",
+          "search_query": "Halloween castle trails, England castle TBA, United Kingdom",
+          "status": "search_link_only"
+        }
+      ],
+      "source_tags": [
+        "dec_26_shortlist"
       ]
     }
   ]

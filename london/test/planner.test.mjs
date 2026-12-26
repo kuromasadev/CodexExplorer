@@ -98,3 +98,25 @@ test('lodging areas rank by selected local legs and rail gateways', () => {
   assert.equal(ranked[0].id,'kingscross');assert(ranked.every((x,i)=>i===0||x.total>=ranked[i-1].total));
   assert.deepEqual(compareBases([]),[]);
 });
+
+test('December 26 shortlist is separately searchable and preserves previous exclusions', async () => {
+  const state = initialState(data), source = 'dec_26_shortlist';
+  const tagged = data.attractions.filter(a => a.source_tags?.includes(source));
+  assert.equal(tagged.length, 40);
+  assert.equal(tagged.length, data.summary.dec_26_shortlist_entries);
+  assert.equal(data.attractions.filter(a => matches(a, { source }, state)).length, 39);
+  assert.equal(data.attractions.filter(a => matches(a, { source, excluded: true }, state)).length, 40);
+  assert.equal(lookup.get('cotswolds-villages').planning_status, 'excluded');
+  assert(!matches(lookup.get('cotswolds-villages'), { source }, state));
+  assert(matches(lookup.get('ceremony-of-the-keys'), { source }, state));
+  assert(matches(lookup.get('kielder-observatory'), { source }, state));
+  assert(matches(lookup.get('cambridge-punting'), { source, search: 'Punting' }, state));
+  assert(matches(lookup.get('postal-museum-mail-rail'), { source, geo: 'London' }, state));
+  assert.equal(lookup.get('halloween-castle-trails').planning_status, 'schedule_dependent');
+  assert.equal(lookup.get('halloween-castle-trails').location.latitude, null);
+  assert.equal(lookup.get('halloween-castle-trails').location.longitude, null);
+  const html = await readFile(new URL('../public/index.html', import.meta.url), 'utf8');
+  assert(html.includes('<option value="dec_26_shortlist">December 26 shortlist</option>'));
+  moveStop(state, 'cambridge-punting', 3, undefined, 90);
+  assert.deepEqual(validateState(JSON.parse(JSON.stringify(state)), ids), state);
+});
